@@ -1,0 +1,2016 @@
+id_cliente,nome,cidade,uf,data_nascimento,segmento
+C0001,Ana Nascimento,Rio de Janeiro,RJ,1976-12-20,Pessoa Física
+C0002,Eduardo Souza,Belo Horizonte,MG,2003-12-05,Pessoa Física
+C0003,Nicolas Santos,Campinas,SP,1957-09-03,Pessoa Física
+C0004,Henrique Rocha,Porto Alegre,RS,1957-05-19,Pessoa Física
+C0005,Nicolas Almeida,Goiânia,GO,1995-04-20,Pessoa Física
+C0006,Fernanda Costa,São Paulo,SP,1992-11-30,Pessoa Física
+C0007,Elisa Rodrigues,,PR,1985-03-13,Pessoa Física
+C0008,Mariana Souza,Rio de Janeiro,RJ,1987-03-17,Pessoa Física
+C0009,Isabela Santos,Campinas,SP,1996-03-20,Pessoa Física
+C0010,Carla Dias,Recife,PE,1981-04-20,Pessoa Física
+C0011,Gabriela Oliveira,Campinas,SP,1959-02-10,Pessoa Física
+C0012,Carla Almeida,Curitiba,PR,1964-01-23,Pessoa Jurídica
+C0013,Olivia Ferreira,Curitiba,PR,1969-08-04,Pessoa Física
+C0014,Gabriela Nascimento,Salvador,BA,1961-05-28,Pessoa Física
+C0015,Eduardo Almeida,Goiânia,GO,1969-08-29,Pessoa Jurídica
+C0016,Isabela Dias,Recife,PE,1974-09-14,Pessoa Física
+C0017,Henrique Santos,São Paulo,SP,1983-04-20,Pessoa Jurídica
+C0018,Carla Rodrigues,Curitiba,PR,2005-11-19,Pessoa Física
+C0019,Beatriz Martins,Porto Alegre,RS,1990-06-30,Pessoa Jurídica
+C0020,Isabela Pereira,Belo Horizonte,MG,1977-02-15,Pessoa Física
+C0021,Nicolas Nunes,Campinas,SP,1990-10-31,Pessoa Física
+C0022,Elisa Rocha,Porto Alegre,RS,1999-04-11,Pessoa Física
+C0023,Igor Souza,São Paulo,SP,1968-09-17,Pessoa Física
+C0024,Yuri Oliveira,Recife,PE,1989-07-09,Pessoa Jurídica
+C0025,Olivia Rocha,Campinas,SP,1977-07-22,Pessoa Física
+C0026,Caio Dias,Rio de Janeiro,RJ,1978-12-09,Pessoa Física
+C0027,João Carvalho,Rio de Janeiro,RJ,1969-03-10,Pessoa Jurídica
+C0028,Eduardo Nascimento,São Paulo,SP,1999-11-29,Pessoa Física
+C0029,Leonardo Souza,Goiânia,GO,1981-10-10,Pessoa Física
+C0030,Lucas Costa,Belo Horizonte,MG,2003-05-23,Pessoa Física
+C0031,Karen Martins,Campinas,SP,1956-09-30,Pessoa Física
+C0032,Juliana Lima,Salvador,BA,1976-06-25,Pessoa Física
+C0033,Juliana Nunes,Porto Alegre,RS,1962-01-24,Pessoa Física
+C0034,Helena Oliveira,Fortaleza,CE,2002-10-16,Pessoa Física
+C0035,Caio Martins,Belo Horizonte,MG,2004-04-28,Pessoa Física
+C0036,Rafaela Mendes,Curitiba,PR,1992-12-17,Pessoa Física
+C0037,Fernanda Rodrigues,Goiânia,GO,1982-12-19,Pessoa Jurídica
+C0038,Olivia Rocha,Salvador,BA,1995-07-04,Pessoa Física
+C0039,Henrique Oliveira,Porto Alegre,RS,1985-05-01,Pessoa Física
+C0040,Thiago Almeida,Campinas,SP,1974-10-04,Pessoa Física
+C0041,Daniela Santos,Rio de Janeiro,RJ,1975-07-16,Pessoa Física
+C0042,Igor Araújo,São Paulo,SP,1961-05-10,Pessoa Física
+C0043,Caio Martins,Curitiba,PR,1974-03-22,Pessoa Física
+C0044,Valentina Martins,Campinas,SP,1976-10-19,Pessoa Jurídica
+C0045,Gabriela Souza,Recife,PE,1963-09-12,Pessoa Jurídica
+C0046,Nicolas Carvalho,Salvador,BA,1996-11-24,Pessoa Física
+C0047,Bruno Ribeiro,Rio de Janeiro,RJ,1985-06-10,Pessoa Física
+C0048,Gabriela Rodrigues,Porto Alegre,RS,2003-02-11,Pessoa Jurídica
+C0049,Nicolas Costa,Belo Horizonte,MG,1979-12-28,Pessoa Jurídica
+C0050,Igor Oliveira,Porto Alegre,RS,1994-10-03,Pessoa Física
+C0051,Beatriz Dias,São Paulo,SP,1956-04-28,Pessoa Física
+C0052,Felipe Carvalho,Porto Alegre,RS,1998-07-27,Pessoa Jurídica
+C0053,Igor Ribeiro,,RS,1960-04-05,Pessoa Física
+C0054,Ana Ribeiro,Recife,PE,1978-10-17,Pessoa Jurídica
+C0055,Nicolas Dias,Curitiba,PR,1998-08-30,Pessoa Física
+C0056,João Rodrigues,Porto Alegre,RS,1960-03-31,Pessoa Física
+C0057,Bruno Santos,Salvador,BA,1997-10-10,Pessoa Física
+C0058,Rafaela Oliveira,São Paulo,SP,1971-09-03,Pessoa Física
+C0059,Carla Almeida,Campinas,SP,1991-03-23,Pessoa Física
+C0060,Henrique Nunes,Campinas,SP,1958-07-26,Pessoa Física
+C0061,Caio Nunes,Recife,PE,2005-09-16,Pessoa Física
+C0062,Gabriela Araújo,Curitiba,PR,1976-05-31,Pessoa Física
+C0063,Elisa Lima,Recife,PE,1996-01-08,Pessoa Física
+C0064,Ana Gomes,Rio de Janeiro,RJ,2005-07-05,Pessoa Física
+C0065,Thiago Rodrigues,Rio de Janeiro,RJ,2000-05-20,Pessoa Física
+C0066,Leonardo Ferreira,Belo Horizonte,MG,1961-03-04,Pessoa Física
+C0067,João Costa,Salvador,BA,1994-04-24,Pessoa Física
+C0068,Gustavo Rocha,Campinas,SP,1955-09-14,Pessoa Física
+C0069,Juliana Pereira,Rio de Janeiro,RJ,1978-09-23,Pessoa Física
+C0070,Eduardo Dias,Rio de Janeiro,RJ,1968-12-11,Pessoa Física
+C0071,Yuri Rodrigues,Curitiba,PR,1985-10-05,Pessoa Física
+C0072,Rafaela Martins,Curitiba,PR,1977-07-12,Pessoa Física
+C0073,Beatriz Carvalho,Rio de Janeiro,RJ,1979-10-28,Pessoa Física
+C0074,Karen Pereira,São Paulo,SP,1978-07-02,Pessoa Física
+C0075,Thiago Carvalho,Fortaleza,CE,2005-04-27,Pessoa Física
+C0076,Carla Pereira,Rio de Janeiro,RJ,2003-12-12,Pessoa Física
+C0077,Valentina Dias,Salvador,BA,1968-04-14,Pessoa Jurídica
+C0078,Bruno Lima,Belo Horizonte,MG,1987-09-18,Pessoa Física
+C0079,Gabriela Almeida,Salvador,BA,1964-03-22,Pessoa Física
+C0080,Juliana Carvalho,Goiânia,GO,1968-11-12,Pessoa Física
+C0081,Gustavo Costa,Belo Horizonte,MG,1991-12-28,Pessoa Física
+C0082,Eduardo Araújo,Belo Horizonte,MG,1991-12-09,Pessoa Física
+C0083,Felipe Souza,Curitiba,PR,1989-04-27,Pessoa Física
+C0084,Henrique Rodrigues,Fortaleza,CE,1996-04-18,Pessoa Física
+C0085,Helena Almeida,Curitiba,PR,1974-12-31,Pessoa Física
+C0086,Mariana Araújo,Porto Alegre,RS,1979-12-30,Pessoa Física
+C0087,Lucas Rocha,Curitiba,PR,1990-11-09,Pessoa Física
+C0088,Diego Nascimento,São Paulo,SP,1971-01-08,Pessoa Física
+C0089,Diego Mendes,São Paulo,SP,1993-12-26,Pessoa Física
+C0090,Nicolas Mendes,Salvador,BA,2000-11-18,Pessoa Física
+C0091,Juliana Nunes,Recife,PE,1972-01-20,Pessoa Física
+C0092,Daniela Carvalho,São Paulo,SP,1955-02-25,Pessoa Física
+C0093,Nicolas Oliveira,Salvador,BA,1984-08-15,Pessoa Física
+C0094,Eduardo Lima,Rio de Janeiro,RJ,2000-06-30,Pessoa Física
+C0095,Karen Ribeiro,Recife,PE,1981-07-11,Pessoa Física
+C0096,Nicolas Ribeiro,Porto Alegre,RS,1970-08-12,Pessoa Física
+C0097,Thiago Silva,Recife,PE,1982-04-06,Pessoa Física
+C0098,Nicolas Nunes,Porto Alegre,RS,1983-11-29,Pessoa Jurídica
+C0099,Olivia Rodrigues,Fortaleza,CE,2000-11-10,Pessoa Jurídica
+C0100,Caio Oliveira,Belo Horizonte,MG,1980-06-17,Pessoa Física
+C0101,Helena Almeida,Rio de Janeiro,RJ,1982-11-06,Pessoa Física
+C0102,Elisa Silva,Porto Alegre,RS,1959-02-23,Pessoa Física
+C0103,Yuri Oliveira,Fortaleza,CE,1995-11-10,Pessoa Jurídica
+C0104,Gabriela Ribeiro,Campinas,SP,1999-05-09,Pessoa Jurídica
+C0105,Elisa Silva,Porto Alegre,RS,1964-07-24,Pessoa Jurídica
+C0106,Felipe Rocha,Porto Alegre,RS,1996-09-04,Pessoa Física
+C0107,Henrique Souza,Goiânia,GO,1995-12-14,Pessoa Física
+C0108,Caio Rocha,Fortaleza,CE,2005-02-21,Pessoa Física
+C0109,Yuri Rocha,Fortaleza,CE,1993-04-14,Pessoa Jurídica
+C0110,Eduardo Martins,Belo Horizonte,MG,1995-05-18,Pessoa Física
+C0111,Helena Nascimento,Porto Alegre,RS,2001-10-07,Pessoa Jurídica
+C0112,Isabela Gomes,Porto Alegre,RS,1961-12-13,Pessoa Física
+C0113,Isabela Araújo,Porto Alegre,RS,1983-09-07,Pessoa Física
+C0114,Elisa Almeida,Belo Horizonte,MG,1989-05-13,Pessoa Física
+C0115,Carla Carvalho,Porto Alegre,RS,1991-07-27,Pessoa Física
+C0116,Olivia Carvalho,Goiânia,GO,1960-08-02,Pessoa Física
+C0117,Mariana Nunes,Recife,PE,1956-10-02,Pessoa Jurídica
+C0118,Ana Ferreira,Fortaleza,CE,1981-10-15,Pessoa Jurídica
+C0119,Thiago Dias,Recife,PE,1974-10-14,Pessoa Jurídica
+C0120,Isabela Carvalho,Porto Alegre,RS,1998-07-27,Pessoa Física
+C0121,Karen Ribeiro,Recife,PE,1969-10-22,Pessoa Jurídica
+C0122,Yuri Dias,Belo Horizonte,MG,1957-06-02,Pessoa Jurídica
+C0123,Valentina Silva,Campinas,SP,1962-07-13,Pessoa Jurídica
+C0124,Igor Gomes,Belo Horizonte,MG,1971-04-21,Pessoa Física
+C0125,Mariana Araújo,Curitiba,PR,1973-12-27,Pessoa Jurídica
+C0126,Karen Ribeiro,Salvador,BA,1979-12-18,Pessoa Jurídica
+C0127,Helena Oliveira,Curitiba,PR,1997-03-12,Pessoa Física
+C0128,Bruno Ferreira,Goiânia,GO,1975-02-12,Pessoa Física
+C0129,Fernanda Silva,São Paulo,SP,1977-03-08,Pessoa Física
+C0130,Yuri Pereira,São Paulo,SP,1976-05-26,Pessoa Física
+C0131,Caio Souza,Fortaleza,CE,2005-08-06,Pessoa Física
+C0132,Daniela Nascimento,Fortaleza,CE,1988-02-04,Pessoa Física
+C0133,Yuri Souza,Campinas,SP,1969-09-10,Pessoa Física
+C0134,Valentina Silva,Rio de Janeiro,RJ,1982-12-27,Pessoa Jurídica
+C0135,Daniela Rodrigues,Recife,PE,1961-10-26,Pessoa Física
+C0136,Daniela Lima,Rio de Janeiro,RJ,1965-11-10,Pessoa Física
+C0137,Thiago Carvalho,Salvador,BA,1988-03-30,Pessoa Física
+C0138,Beatriz Araújo,Goiânia,GO,1956-02-19,Pessoa Jurídica
+C0139,Diego Carvalho,Fortaleza,CE,1987-06-30,Pessoa Jurídica
+C0140,Nicolas Costa,Belo Horizonte,MG,2001-10-22,Pessoa Física
+C0141,Gustavo Dias,Campinas,SP,1998-05-18,Pessoa Jurídica
+C0142,Helena Nunes,Recife,PE,1979-01-29,Pessoa Física
+C0143,Helena Oliveira,Porto Alegre,RS,1980-01-09,Pessoa Jurídica
+C0144,Fernanda Gomes,Porto Alegre,RS,1988-12-31,Pessoa Física
+C0145,Paulo Araújo,São Paulo,SP,1971-04-25,Pessoa Jurídica
+C0146,Lucas Nascimento,Porto Alegre,RS,1985-07-14,Pessoa Física
+C0147,Daniela Nascimento,Campinas,SP,2004-11-11,Pessoa Física
+C0148,Gabriela Oliveira,Goiânia,GO,1976-08-26,Pessoa Jurídica
+C0149,Thiago Almeida,Fortaleza,CE,1997-09-17,Pessoa Jurídica
+C0150,Gustavo Silva,Fortaleza,CE,1963-05-08,Pessoa Física
+C0151,Mariana Almeida,Porto Alegre,RS,1982-06-21,Pessoa Física
+C0152,Thiago Rocha,Fortaleza,CE,1985-11-03,Pessoa Jurídica
+C0153,Karen Ferreira,Goiânia,GO,1995-09-16,Pessoa Física
+C0154,Isabela Almeida,Curitiba,PR,1965-10-28,Pessoa Física
+C0155,Diego Dias,Salvador,BA,1971-08-11,Pessoa Física
+C0156,Eduardo Martins,Porto Alegre,RS,1979-10-22,Pessoa Física
+C0157,Helena Rodrigues,Rio de Janeiro,RJ,1981-07-30,Pessoa Física
+C0158,Felipe Lima,Salvador,BA,1956-04-08,Pessoa Física
+C0159,Bruno Santos,Curitiba,PR,2004-08-23,Pessoa Física
+C0160,Beatriz Martins,Belo Horizonte,MG,1964-03-15,Pessoa Física
+C0161,João Martins,Campinas,SP,1997-12-12,Pessoa Jurídica
+C0162,Felipe Santos,Salvador,BA,1977-08-26,Pessoa Jurídica
+C0163,Helena Oliveira,Rio de Janeiro,RJ,1990-12-13,Pessoa Jurídica
+C0164,Valentina Santos,Rio de Janeiro,RJ,1968-08-11,Pessoa Física
+C0165,João Oliveira,Campinas,SP,1977-04-07,Pessoa Física
+C0166,Fernanda Carvalho,Goiânia,GO,1975-04-01,Pessoa Jurídica
+C0167,Leonardo Gomes,Fortaleza,CE,1981-09-04,Pessoa Jurídica
+C0168,Valentina Mendes,Curitiba,PR,1960-05-27,Pessoa Física
+C0169,Beatriz Rodrigues,Porto Alegre,RS,1978-09-28,Pessoa Física
+C0170,Henrique Costa,Belo Horizonte,MG,2004-07-09,Pessoa Física
+C0171,Ana Carvalho,Belo Horizonte,MG,1995-06-02,Pessoa Jurídica
+C0172,Bruno Almeida,Curitiba,PR,1980-11-05,Pessoa Física
+C0173,Carla Almeida,Fortaleza,CE,1978-09-25,Pessoa Física
+C0174,Diego Dias,Recife,PE,1975-03-03,Pessoa Física
+C0175,Helena Pereira,Curitiba,PR,1961-05-28,Pessoa Física
+C0176,Gustavo Lima,Belo Horizonte,MG,1980-11-22,Pessoa Jurídica
+C0177,Olivia Lima,Rio de Janeiro,RJ,1991-02-10,Pessoa Física
+C0178,Thiago Martins,Goiânia,GO,1994-04-10,Pessoa Física
+C0179,Bruno Carvalho,Campinas,SP,1983-12-01,Pessoa Física
+C0180,Carla Almeida,São Paulo,SP,1956-11-10,Pessoa Física
+C0181,Bruno Costa,Campinas,SP,1997-03-18,Pessoa Jurídica
+C0182,Felipe Nunes,Curitiba,PR,1994-02-08,Pessoa Jurídica
+C0183,Paulo Ferreira,Rio de Janeiro,RJ,1991-08-20,Pessoa Física
+C0184,Caio Souza,Salvador,BA,1969-06-05,Pessoa Física
+C0185,Daniela Martins,Recife,PE,1980-11-09,Pessoa Jurídica
+C0186,Bruno Gomes,Goiânia,GO,1962-11-25,Pessoa Física
+C0187,Karen Souza,Curitiba,PR,1991-04-06,Pessoa Física
+C0188,Olivia Carvalho,Goiânia,GO,1959-11-12,Pessoa Física
+C0189,Lucas Mendes,Goiânia,GO,1999-09-21,Pessoa Jurídica
+C0190,Gabriela Nascimento,São Paulo,SP,2004-04-09,Pessoa Física
+C0191,Olivia Martins,Curitiba,PR,1965-11-22,Pessoa Física
+C0192,Gustavo Almeida,Campinas,SP,1969-03-17,Pessoa Física
+C0193,Ana Dias,Goiânia,GO,1991-08-09,Pessoa Física
+C0194,Helena Souza,Porto Alegre,RS,1996-05-25,Pessoa Física
+C0195,Paulo Lima,Belo Horizonte,MG,2000-08-26,Pessoa Física
+C0196,Helena Martins,Recife,PE,1997-05-13,Pessoa Física
+C0197,Thiago Pereira,Fortaleza,CE,1989-05-31,Pessoa Física
+C0198,Rafaela Pereira,Campinas,SP,1961-04-06,Pessoa Física
+C0199,Karen Rocha,Recife,PE,1978-12-20,Pessoa Física
+C0200,Eduardo Lima,Curitiba,PR,1998-12-05,Pessoa Física
+C0201,Thiago Martins,Fortaleza,CE,1985-12-18,Pessoa Física
+C0202,Fernanda Dias,Goiânia,GO,1988-11-03,Pessoa Jurídica
+C0203,Igor Rodrigues,Salvador,BA,1976-06-04,Pessoa Jurídica
+C0204,Igor Carvalho,Porto Alegre,RS,1958-12-01,Pessoa Física
+C0205,Daniela Ribeiro,Fortaleza,CE,1989-08-21,Pessoa Física
+C0206,Bruno Pereira,,CE,2000-01-24,Pessoa Física
+C0207,Igor Gomes,Rio de Janeiro,RJ,1963-12-12,Pessoa Jurídica
+C0208,Eduardo Pereira,São Paulo,SP,1991-10-13,Pessoa Física
+C0209,Paulo Nascimento,Rio de Janeiro,RJ,1985-05-16,Pessoa Jurídica
+C0210,Igor Araújo,Rio de Janeiro,RJ,2002-11-15,Pessoa Jurídica
+C0211,Beatriz Martins,Salvador,BA,2003-07-16,Pessoa Física
+C0212,Carla Almeida,Campinas,SP,1980-10-12,Pessoa Física
+C0213,Nicolas Souza,Rio de Janeiro,RJ,1964-01-07,Pessoa Jurídica
+C0214,Daniela Lima,Belo Horizonte,MG,1957-08-06,Pessoa Física
+C0215,Gustavo Santos,Salvador,BA,1981-04-27,Pessoa Física
+C0216,Nicolas Pereira,Salvador,BA,1976-11-27,Pessoa Jurídica
+C0217,Caio Costa,Campinas,SP,1970-04-02,Pessoa Física
+C0218,Yuri Ribeiro,Rio de Janeiro,RJ,1976-08-09,Pessoa Jurídica
+C0219,Elisa Almeida,Campinas,SP,1996-05-15,Pessoa Física
+C0220,Isabela Silva,Fortaleza,CE,1996-09-27,Pessoa Física
+C0221,Felipe Oliveira,Goiânia,GO,1994-08-18,Pessoa Física
+C0222,João Carvalho,Campinas,SP,1977-06-09,Pessoa Jurídica
+C0223,Gabriela Ribeiro,Curitiba,PR,1998-05-08,Pessoa Física
+C0224,Mariana Nunes,Porto Alegre,RS,1987-03-16,Pessoa Física
+C0225,Ana Ribeiro,Curitiba,PR,1979-08-17,Pessoa Física
+C0226,Igor Santos,Campinas,SP,1999-07-25,Pessoa Física
+C0227,Yuri Ferreira,Porto Alegre,RS,1974-08-25,Pessoa Física
+C0228,Isabela Pereira,Campinas,SP,1963-09-19,Pessoa Física
+C0229,Gustavo Gomes,Curitiba,PR,1957-12-29,Pessoa Física
+C0230,Carla Lima,Belo Horizonte,MG,1984-04-23,Pessoa Jurídica
+C0231,Gabriela Pereira,Belo Horizonte,MG,2003-05-24,Pessoa Física
+C0232,Rafaela Nascimento,Goiânia,GO,1969-10-05,Pessoa Física
+C0233,Gustavo Lima,Fortaleza,CE,1985-05-22,Pessoa Física
+C0234,Carla Pereira,Fortaleza,CE,1975-03-29,Pessoa Jurídica
+C0235,Lucas Oliveira,Goiânia,GO,1990-05-26,Pessoa Física
+C0236,Thiago Souza,Curitiba,PR,1995-10-20,Pessoa Física
+C0237,Valentina Ribeiro,Curitiba,PR,1988-04-29,Pessoa Física
+C0238,Paulo Silva,Porto Alegre,RS,2005-05-14,Pessoa Física
+C0239,Henrique Oliveira,Campinas,SP,1996-08-26,Pessoa Física
+C0240,Diego Pereira,Recife,PE,1959-01-25,Pessoa Física
+C0241,Paulo Souza,Curitiba,PR,1963-09-20,Pessoa Física
+C0242,Elisa Ribeiro,Goiânia,GO,1995-09-12,Pessoa Física
+C0243,Nicolas Nunes,Goiânia,GO,1968-11-11,Pessoa Jurídica
+C0244,Helena Martins,Rio de Janeiro,RJ,1991-08-13,Pessoa Física
+C0245,Daniela Ferreira,São Paulo,SP,1974-06-29,Pessoa Jurídica
+C0246,Henrique Ferreira,Fortaleza,CE,1963-11-30,Pessoa Física
+C0247,Juliana Ferreira,Goiânia,GO,1960-06-07,Pessoa Jurídica
+C0248,Gabriela Souza,Curitiba,PR,1995-10-18,Pessoa Física
+C0249,Beatriz Mendes,Porto Alegre,RS,1956-11-30,Pessoa Física
+C0250,Henrique Pereira,Salvador,BA,2005-08-26,Pessoa Física
+C0251,Helena Dias,Rio de Janeiro,RJ,1973-08-02,Pessoa Física
+C0252,Karen Pereira,,RS,1955-04-03,Pessoa Física
+C0253,Elisa Dias,Belo Horizonte,MG,1977-06-27,Pessoa Física
+C0254,Caio Silva,Rio de Janeiro,RJ,1966-10-28,Pessoa Física
+C0255,Gustavo Almeida,Salvador,BA,1984-01-18,Pessoa Física
+C0256,Isabela Santos,Belo Horizonte,MG,1966-05-16,Pessoa Jurídica
+C0257,Diego Oliveira,Goiânia,GO,1997-09-22,Pessoa Jurídica
+C0258,Rafaela Nunes,Salvador,BA,1964-10-13,Pessoa Jurídica
+C0259,Henrique Mendes,Goiânia,GO,1958-11-21,Pessoa Física
+C0260,Beatriz Silva,Fortaleza,CE,1960-06-16,Pessoa Jurídica
+C0261,Nicolas Souza,Recife,PE,1998-12-26,Pessoa Jurídica
+C0262,Juliana Oliveira,Rio de Janeiro,RJ,1983-11-24,Pessoa Física
+C0263,Elisa Nascimento,Rio de Janeiro,RJ,2004-03-12,Pessoa Física
+C0264,Yuri Rocha,Recife,PE,1981-06-16,Pessoa Jurídica
+C0265,Yuri Carvalho,Goiânia,GO,1963-11-24,Pessoa Física
+C0266,Eduardo Rodrigues,Goiânia,GO,1993-08-01,Pessoa Jurídica
+C0267,Nicolas Araújo,Porto Alegre,RS,1995-09-08,Pessoa Jurídica
+C0268,Eduardo Souza,Recife,PE,1983-01-15,Pessoa Jurídica
+C0269,Caio Nascimento,Salvador,BA,1988-07-31,Pessoa Física
+C0270,Carla Oliveira,Fortaleza,CE,1962-08-29,Pessoa Física
+C0271,Diego Ferreira,Recife,PE,1966-09-03,Pessoa Física
+C0272,Thiago Dias,Campinas,SP,1984-07-28,Pessoa Física
+C0273,Lucas Carvalho,Recife,PE,1959-08-13,Pessoa Física
+C0274,João Ferreira,Campinas,SP,1964-04-17,Pessoa Física
+C0275,Caio Martins,Belo Horizonte,MG,1975-02-13,Pessoa Física
+C0276,Igor Dias,Salvador,BA,1987-12-23,Pessoa Física
+C0277,Valentina Almeida,Curitiba,PR,1993-07-01,Pessoa Física
+C0278,Leonardo Nascimento,Campinas,SP,1957-08-06,Pessoa Física
+C0279,Daniela Lima,Curitiba,PR,1985-06-27,Pessoa Física
+C0280,Felipe Pereira,São Paulo,SP,2005-10-22,Pessoa Jurídica
+C0281,Elisa Silva,Rio de Janeiro,RJ,1963-03-26,Pessoa Física
+C0282,Nicolas Gomes,Recife,PE,1985-08-01,Pessoa Física
+C0283,João Araújo,Salvador,BA,2005-12-02,Pessoa Física
+C0284,Elisa Costa,São Paulo,SP,1959-06-19,Pessoa Física
+C0285,Olivia Carvalho,,PR,1998-07-28,Pessoa Jurídica
+C0286,Isabela Rodrigues,Recife,PE,2000-12-18,Pessoa Física
+C0287,Nicolas Souza,Salvador,BA,1980-05-30,Pessoa Jurídica
+C0288,Caio Lima,Goiânia,GO,1959-01-28,Pessoa Física
+C0289,Yuri Santos,Recife,PE,1955-09-09,Pessoa Física
+C0290,Gabriela Pereira,Curitiba,PR,1977-12-03,Pessoa Física
+C0291,Diego Silva,Salvador,BA,1999-08-16,Pessoa Jurídica
+C0292,Elisa Ribeiro,Belo Horizonte,MG,2002-10-12,Pessoa Física
+C0293,Thiago Ferreira,Goiânia,GO,1961-06-19,Pessoa Jurídica
+C0294,Nicolas Silva,São Paulo,SP,1996-03-31,Pessoa Física
+C0295,Valentina Carvalho,Salvador,BA,1991-04-14,Pessoa Jurídica
+C0296,Diego Ribeiro,Curitiba,PR,1956-11-14,Pessoa Física
+C0297,Gustavo Mendes,Belo Horizonte,MG,1996-04-11,Pessoa Física
+C0298,Nicolas Souza,Rio de Janeiro,RJ,1976-10-29,Pessoa Jurídica
+C0299,Mariana Rocha,Campinas,SP,1962-01-21,Pessoa Jurídica
+C0300,Eduardo Araújo,Curitiba,PR,1974-11-17,Pessoa Física
+C0301,Carla Rocha,Belo Horizonte,MG,1965-03-25,Pessoa Física
+C0302,Lucas Pereira,Salvador,BA,1976-03-13,Pessoa Física
+C0303,Isabela Rodrigues,Belo Horizonte,MG,1970-07-26,Pessoa Física
+C0304,Felipe Martins,Rio de Janeiro,RJ,1996-08-15,Pessoa Jurídica
+C0305,Beatriz Mendes,Campinas,SP,1983-12-30,Pessoa Física
+C0306,Olivia Oliveira,Belo Horizonte,MG,1997-01-25,Pessoa Jurídica
+C0307,Gustavo Nascimento,Curitiba,PR,1960-01-15,Pessoa Física
+C0308,Carla Lima,Goiânia,GO,1996-06-04,Pessoa Jurídica
+C0309,Bruno Ferreira,São Paulo,SP,1980-10-02,Pessoa Física
+C0310,Yuri Mendes,Rio de Janeiro,RJ,2000-06-28,Pessoa Jurídica
+C0311,Valentina Dias,Fortaleza,CE,1958-09-06,Pessoa Jurídica
+C0312,Beatriz Rodrigues,Campinas,SP,1983-11-05,Pessoa Jurídica
+C0313,Elisa Santos,Goiânia,GO,1995-06-02,Pessoa Física
+C0314,Daniela Oliveira,Salvador,BA,2000-04-07,Pessoa Física
+C0315,Henrique Gomes,São Paulo,SP,1994-06-03,Pessoa Física
+C0316,Lucas Lima,Salvador,BA,1989-10-03,Pessoa Jurídica
+C0317,Caio Mendes,Salvador,BA,1959-09-12,Pessoa Física
+C0318,Karen Souza,Rio de Janeiro,RJ,2005-01-21,Pessoa Jurídica
+C0319,Isabela Mendes,Curitiba,PR,1968-06-28,Pessoa Física
+C0320,Valentina Pereira,Rio de Janeiro,RJ,1986-05-20,Pessoa Física
+C0321,Elisa Mendes,Recife,PE,1962-08-08,Pessoa Física
+C0322,Mariana Araújo,Goiânia,GO,1966-06-19,Pessoa Física
+C0323,Rafaela Ferreira,Recife,PE,1956-08-20,Pessoa Física
+C0324,Felipe Rodrigues,Curitiba,PR,1985-08-28,Pessoa Jurídica
+C0325,Henrique Pereira,Porto Alegre,RS,1968-11-25,Pessoa Física
+C0326,Igor Souza,Curitiba,PR,2000-07-18,Pessoa Física
+C0327,Juliana Mendes,Salvador,BA,1966-10-04,Pessoa Jurídica
+C0328,Felipe Costa,Belo Horizonte,MG,1969-11-07,Pessoa Jurídica
+C0329,Nicolas Ferreira,São Paulo,SP,1976-04-23,Pessoa Jurídica
+C0330,João Gomes,Campinas,SP,1975-12-29,Pessoa Física
+C0331,Gustavo Martins,Curitiba,PR,1972-05-28,Pessoa Física
+C0332,Olivia Gomes,Campinas,SP,1980-04-12,Pessoa Jurídica
+C0333,Rafaela Carvalho,Goiânia,GO,1969-07-16,Pessoa Física
+C0334,Elisa Nascimento,Campinas,SP,1959-09-06,Pessoa Jurídica
+C0335,Thiago Souza,Salvador,BA,2001-04-14,Pessoa Física
+C0336,Carla Costa,Curitiba,PR,1979-06-22,Pessoa Jurídica
+C0337,Elisa Carvalho,Goiânia,GO,1963-03-25,Pessoa Física
+C0338,Juliana Ferreira,Fortaleza,CE,1957-05-23,Pessoa Jurídica
+C0339,Mariana Rocha,São Paulo,SP,1988-07-19,Pessoa Física
+C0340,Carla Ferreira,Recife,PE,1975-02-22,Pessoa Física
+C0341,Leonardo Souza,Salvador,BA,1985-01-29,Pessoa Física
+C0342,Bruno Lima,Belo Horizonte,MG,1997-05-21,Pessoa Física
+C0343,Olivia Mendes,Fortaleza,CE,1955-06-22,Pessoa Física
+C0344,Isabela Rodrigues,São Paulo,SP,1968-05-31,Pessoa Jurídica
+C0345,Fernanda Lima,Rio de Janeiro,RJ,1976-04-26,Pessoa Física
+C0346,Bruno Almeida,Rio de Janeiro,RJ,1992-08-30,Pessoa Jurídica
+C0347,Diego Martins,Rio de Janeiro,RJ,2003-02-03,Pessoa Física
+C0348,Valentina Almeida,Goiânia,GO,1967-11-18,Pessoa Física
+C0349,Ana Mendes,Recife,PE,1986-08-27,Pessoa Física
+C0350,Nicolas Costa,Campinas,SP,1962-09-06,Pessoa Física
+C0351,Rafaela Dias,Rio de Janeiro,RJ,2000-07-07,Pessoa Física
+C0352,Igor Martins,Recife,PE,1958-11-27,Pessoa Jurídica
+C0353,Isabela Silva,Salvador,BA,1987-01-14,Pessoa Física
+C0354,Henrique Souza,Salvador,BA,1984-10-30,Pessoa Física
+C0355,Lucas Dias,São Paulo,SP,1985-05-16,Pessoa Física
+C0356,Daniela Martins,Fortaleza,CE,1971-05-09,Pessoa Física
+C0357,Daniela Gomes,Rio de Janeiro,RJ,1958-04-26,Pessoa Física
+C0358,Bruno Rodrigues,Porto Alegre,RS,1958-10-05,Pessoa Física
+C0359,Rafaela Ribeiro,Curitiba,PR,2003-09-20,Pessoa Jurídica
+C0360,Bruno Rodrigues,Curitiba,PR,1980-09-01,Pessoa Física
+C0361,Igor Araújo,São Paulo,SP,1979-07-06,Pessoa Física
+C0362,Nicolas Ribeiro,Salvador,BA,1994-06-14,Pessoa Jurídica
+C0363,Felipe Martins,Salvador,BA,1999-08-20,Pessoa Física
+C0364,Isabela Oliveira,Goiânia,GO,1993-01-31,Pessoa Física
+C0365,Yuri Costa,Recife,PE,2003-12-09,Pessoa Física
+C0366,Diego Oliveira,Salvador,BA,1984-06-02,Pessoa Física
+C0367,Olivia Mendes,Curitiba,PR,1993-03-24,Pessoa Física
+C0368,Lucas Gomes,Fortaleza,CE,1958-10-19,Pessoa Física
+C0369,Nicolas Nascimento,Campinas,SP,1960-02-23,Pessoa Física
+C0370,Lucas Rocha,Recife,PE,1969-05-09,Pessoa Física
+C0371,Igor Mendes,Belo Horizonte,MG,1994-04-24,Pessoa Física
+C0372,Carla Almeida,Belo Horizonte,MG,1987-11-12,Pessoa Física
+C0373,Valentina Santos,Recife,PE,1968-10-06,Pessoa Jurídica
+C0374,Lucas Gomes,Salvador,BA,1961-11-24,Pessoa Física
+C0375,Lucas Ribeiro,Goiânia,GO,1983-03-16,Pessoa Física
+C0376,Diego Silva,Porto Alegre,RS,1971-09-10,Pessoa Jurídica
+C0377,Mariana Dias,Goiânia,GO,1965-07-25,Pessoa Física
+C0378,Daniela Gomes,Curitiba,PR,1974-04-02,Pessoa Física
+C0379,Gabriela Souza,Fortaleza,CE,1967-03-06,Pessoa Física
+C0380,Felipe Gomes,Fortaleza,CE,1962-11-16,Pessoa Física
+C0381,Daniela Oliveira,Salvador,BA,2004-05-05,Pessoa Física
+C0382,Igor Costa,Curitiba,PR,1970-08-14,Pessoa Física
+C0383,Henrique Souza,Goiânia,GO,1973-01-11,Pessoa Física
+C0384,Gustavo Martins,Porto Alegre,RS,1957-05-11,Pessoa Física
+C0385,Valentina Ferreira,Goiânia,GO,1996-12-06,Pessoa Física
+C0386,Juliana Oliveira,Campinas,SP,1960-11-24,Pessoa Física
+C0387,Daniela Martins,Recife,PE,2002-02-28,Pessoa Jurídica
+C0388,Helena Nunes,Recife,PE,1961-08-13,Pessoa Física
+C0389,Beatriz Oliveira,Salvador,BA,1995-05-15,Pessoa Jurídica
+C0390,Lucas Pereira,Goiânia,GO,2004-06-17,Pessoa Física
+C0391,Nicolas Rocha,Belo Horizonte,MG,1959-12-21,Pessoa Física
+C0392,Elisa Lima,Goiânia,GO,1969-10-09,Pessoa Física
+C0393,Leonardo Almeida,Salvador,BA,1986-01-16,Pessoa Física
+C0394,Isabela Rodrigues,Rio de Janeiro,RJ,2004-06-01,Pessoa Física
+C0395,Beatriz Lima,Belo Horizonte,MG,2002-11-11,Pessoa Física
+C0396,Beatriz Costa,Goiânia,GO,1968-10-31,Pessoa Física
+C0397,Eduardo Mendes,Campinas,SP,1985-04-16,Pessoa Física
+C0398,Carla Santos,São Paulo,SP,1978-09-29,Pessoa Física
+C0399,Nicolas Mendes,Campinas,SP,1957-09-19,Pessoa Jurídica
+C0400,João Lima,Goiânia,GO,1998-04-30,Pessoa Física
+C0401,João Gomes,Recife,PE,1961-07-19,Pessoa Física
+C0402,Olivia Carvalho,Belo Horizonte,MG,1998-06-11,Pessoa Jurídica
+C0403,Karen Mendes,Porto Alegre,RS,1967-11-21,Pessoa Física
+C0404,Eduardo Ferreira,Salvador,BA,1990-10-09,Pessoa Física
+C0405,Rafaela Dias,Salvador,BA,1964-07-11,Pessoa Física
+C0406,Olivia Souza,Porto Alegre,RS,1978-12-30,Pessoa Jurídica
+C0407,Elisa Souza,Porto Alegre,RS,1959-07-17,Pessoa Física
+C0408,Igor Mendes,Recife,PE,1992-07-06,Pessoa Física
+C0409,Helena Araújo,Belo Horizonte,MG,1983-01-21,Pessoa Física
+C0410,Paulo Rocha,Belo Horizonte,MG,1996-11-17,Pessoa Jurídica
+C0411,Paulo Silva,Curitiba,PR,1963-01-29,Pessoa Jurídica
+C0412,Olivia Almeida,Goiânia,GO,1974-04-20,Pessoa Física
+C0413,Bruno Lima,São Paulo,SP,1999-05-26,Pessoa Jurídica
+C0414,Thiago Silva,Curitiba,PR,1964-08-23,Pessoa Jurídica
+C0415,Juliana Nascimento,Belo Horizonte,MG,1987-10-25,Pessoa Jurídica
+C0416,Bruno Ribeiro,Salvador,BA,1959-08-04,Pessoa Física
+C0417,Thiago Lima,Salvador,BA,1961-08-06,Pessoa Jurídica
+C0418,Olivia Dias,Goiânia,GO,1980-02-04,Pessoa Física
+C0419,Diego Ribeiro,Belo Horizonte,MG,1988-06-24,Pessoa Física
+C0420,Lucas Pereira,Goiânia,GO,1972-11-09,Pessoa Jurídica
+C0421,Bruno Santos,Goiânia,GO,1958-06-29,Pessoa Física
+C0422,Gustavo Martins,Salvador,BA,2001-08-04,Pessoa Jurídica
+C0423,Yuri Rocha,Belo Horizonte,MG,1967-07-17,Pessoa Física
+C0424,Karen Costa,Campinas,SP,1990-04-03,Pessoa Física
+C0425,Karen Rocha,Campinas,SP,2000-09-23,Pessoa Jurídica
+C0426,João Martins,Campinas,SP,1956-06-29,Pessoa Física
+C0427,Caio Souza,Salvador,BA,1992-05-15,Pessoa Física
+C0428,Yuri Martins,São Paulo,SP,1978-10-27,Pessoa Física
+C0429,Valentina Martins,São Paulo,SP,1970-04-19,Pessoa Jurídica
+C0430,Helena Almeida,Belo Horizonte,MG,1957-10-31,Pessoa Física
+C0431,Ana Gomes,Porto Alegre,RS,1983-02-22,Pessoa Jurídica
+C0432,Nicolas Rodrigues,Belo Horizonte,MG,1991-10-26,Pessoa Jurídica
+C0433,Daniela Pereira,São Paulo,SP,2001-07-14,Pessoa Física
+C0434,Karen Martins,Goiânia,GO,2002-02-21,Pessoa Jurídica
+C0435,Felipe Gomes,Salvador,BA,2002-10-30,Pessoa Física
+C0436,Lucas Nascimento,Goiânia,GO,1998-06-09,Pessoa Física
+C0437,Isabela Dias,Porto Alegre,RS,1981-10-12,Pessoa Física
+C0438,Fernanda Lima,Curitiba,PR,1973-08-06,Pessoa Jurídica
+C0439,Paulo Ferreira,Salvador,BA,2005-04-14,Pessoa Física
+C0440,Diego Nunes,Curitiba,PR,2003-09-25,Pessoa Jurídica
+C0441,Helena Ferreira,Recife,PE,1968-02-21,Pessoa Física
+C0442,João Oliveira,São Paulo,SP,1986-01-27,Pessoa Jurídica
+C0443,Eduardo Martins,Curitiba,PR,1974-03-13,Pessoa Física
+C0444,Isabela Dias,Goiânia,GO,1979-05-15,Pessoa Física
+C0445,Yuri Nunes,Rio de Janeiro,RJ,1976-06-19,Pessoa Física
+C0446,Caio Rocha,São Paulo,SP,1975-03-31,Pessoa Física
+C0447,Diego Carvalho,São Paulo,SP,1984-08-19,Pessoa Jurídica
+C0448,Caio Pereira,Rio de Janeiro,RJ,1955-06-19,Pessoa Física
+C0449,Beatriz Martins,Recife,PE,1997-11-01,Pessoa Física
+C0450,Karen Lima,Curitiba,PR,1960-04-22,Pessoa Física
+C0451,Henrique Dias,Campinas,SP,1958-05-07,Pessoa Física
+C0452,Juliana Costa,Recife,PE,1958-04-05,Pessoa Jurídica
+C0453,Felipe Lima,Fortaleza,CE,1958-05-12,Pessoa Física
+C0454,Valentina Mendes,Curitiba,PR,1964-08-17,Pessoa Física
+C0455,Olivia Dias,Curitiba,PR,2002-01-14,Pessoa Jurídica
+C0456,Igor Rocha,Belo Horizonte,MG,1996-12-27,Pessoa Física
+C0457,Gustavo Souza,Porto Alegre,RS,1984-08-31,Pessoa Física
+C0458,Beatriz Nascimento,Fortaleza,CE,1971-09-15,Pessoa Física
+C0459,Gustavo Lima,Salvador,BA,2005-12-09,Pessoa Física
+C0460,Yuri Ribeiro,Belo Horizonte,MG,1993-05-15,Pessoa Física
+C0461,Mariana Souza,Rio de Janeiro,RJ,1971-07-30,Pessoa Física
+C0462,Karen Almeida,Fortaleza,CE,1955-08-12,Pessoa Física
+C0463,Henrique Gomes,Recife,PE,1978-12-14,Pessoa Física
+C0464,Valentina Nunes,Curitiba,PR,1956-01-10,Pessoa Física
+C0465,Daniela Almeida,Salvador,BA,1960-07-28,Pessoa Física
+C0466,João Costa,Fortaleza,CE,1991-05-16,Pessoa Física
+C0467,Beatriz Lima,Rio de Janeiro,RJ,1987-12-22,Pessoa Física
+C0468,Elisa Martins,Porto Alegre,RS,1968-09-28,Pessoa Jurídica
+C0469,Lucas Carvalho,Campinas,SP,2004-04-10,Pessoa Jurídica
+C0470,Gustavo Rodrigues,Goiânia,GO,1977-03-14,Pessoa Física
+C0471,Olivia Rocha,Goiânia,GO,1987-06-16,Pessoa Física
+C0472,Diego Santos,Campinas,SP,2004-02-18,Pessoa Física
+C0473,Thiago Pereira,Campinas,SP,1969-10-05,Pessoa Física
+C0474,Olivia Souza,Goiânia,GO,1973-06-05,Pessoa Jurídica
+C0475,Juliana Rocha,Rio de Janeiro,RJ,1994-12-19,Pessoa Física
+C0476,Elisa Rocha,Fortaleza,CE,1992-04-08,Pessoa Jurídica
+C0477,Bruno Dias,Campinas,SP,1996-06-25,Pessoa Física
+C0478,Mariana Nascimento,São Paulo,SP,1955-04-09,Pessoa Física
+C0479,Carla Santos,Campinas,SP,1993-01-04,Pessoa Física
+C0480,Thiago Santos,Rio de Janeiro,RJ,1961-03-11,Pessoa Jurídica
+C0481,João Carvalho,São Paulo,SP,1971-02-23,Pessoa Física
+C0482,Lucas Ribeiro,Recife,PE,1995-03-29,Pessoa Jurídica
+C0483,Carla Dias,Recife,PE,1966-12-06,Pessoa Física
+C0484,Felipe Dias,Rio de Janeiro,RJ,1990-04-06,Pessoa Física
+C0485,Helena Silva,Porto Alegre,RS,1957-01-14,Pessoa Física
+C0486,Caio Dias,Fortaleza,CE,1993-01-18,Pessoa Jurídica
+C0487,Henrique Gomes,Porto Alegre,RS,1986-01-20,Pessoa Física
+C0488,Gabriela Souza,Curitiba,PR,1957-11-21,Pessoa Jurídica
+C0489,Fernanda Silva,Campinas,SP,1976-08-04,Pessoa Física
+C0490,Diego Mendes,Rio de Janeiro,RJ,1958-01-05,Pessoa Jurídica
+C0491,Caio Santos,Campinas,SP,1976-12-15,Pessoa Física
+C0492,Olivia Almeida,Recife,PE,2003-06-04,Pessoa Física
+C0493,Elisa Rocha,São Paulo,SP,1980-12-13,Pessoa Física
+C0494,Karen Nunes,Campinas,SP,1983-10-08,Pessoa Física
+C0495,Juliana Pereira,Curitiba,PR,2001-10-06,Pessoa Física
+C0496,João Nascimento,Recife,PE,1960-06-20,Pessoa Física
+C0497,Thiago Martins,Recife,PE,1959-03-17,Pessoa Física
+C0498,Gustavo Rocha,Recife,PE,1983-08-06,Pessoa Jurídica
+C0499,Elisa Lima,Recife,PE,1988-10-09,Pessoa Física
+C0500,Paulo Almeida,Goiânia,GO,1975-03-21,Pessoa Física
+C0501,Gustavo Gomes,Belo Horizonte,MG,1960-03-03,Pessoa Jurídica
+C0502,Thiago Rocha,Recife,PE,1967-01-11,Pessoa Jurídica
+C0503,Isabela Rodrigues,Porto Alegre,RS,1984-08-18,Pessoa Física
+C0504,Igor Ferreira,Fortaleza,CE,1963-04-18,Pessoa Física
+C0505,Isabela Ribeiro,São Paulo,SP,1958-07-19,Pessoa Física
+C0506,Gustavo Nunes,Porto Alegre,RS,2005-02-19,Pessoa Física
+C0507,Gabriela Araújo,Fortaleza,CE,1982-03-14,Pessoa Física
+C0508,Leonardo Rodrigues,Porto Alegre,RS,1965-07-11,Pessoa Jurídica
+C0509,Daniela Mendes,Porto Alegre,RS,1973-05-07,Pessoa Jurídica
+C0510,Thiago Araújo,Porto Alegre,RS,1980-05-24,Pessoa Jurídica
+C0511,Thiago Ferreira,Fortaleza,CE,1982-09-02,Pessoa Física
+C0512,Rafaela Martins,Salvador,BA,1996-10-22,Pessoa Física
+C0513,Fernanda Araújo,Fortaleza,CE,1973-03-23,Pessoa Física
+C0514,Nicolas Santos,Salvador,BA,2005-06-19,Pessoa Física
+C0515,Ana Nascimento,Belo Horizonte,MG,2004-08-21,Pessoa Jurídica
+C0516,Elisa Rodrigues,Curitiba,PR,1984-08-05,Pessoa Física
+C0517,Valentina Almeida,Recife,PE,1999-10-18,Pessoa Física
+C0518,Fernanda Martins,Curitiba,PR,1999-01-05,Pessoa Jurídica
+C0519,Eduardo Ferreira,Belo Horizonte,MG,1970-03-09,Pessoa Física
+C0520,Paulo Costa,Goiânia,GO,2003-08-21,Pessoa Física
+C0521,Bruno Oliveira,Goiânia,GO,1959-05-09,Pessoa Física
+C0522,Elisa Almeida,Recife,PE,1961-02-05,Pessoa Física
+C0523,Gabriela Rocha,São Paulo,SP,1995-11-29,Pessoa Física
+C0524,Yuri Mendes,São Paulo,SP,1998-05-08,Pessoa Jurídica
+C0525,Ana Dias,São Paulo,SP,2004-06-28,Pessoa Jurídica
+C0526,Ana Rocha,São Paulo,SP,1979-08-25,Pessoa Física
+C0527,Rafaela Carvalho,São Paulo,SP,1971-01-31,Pessoa Física
+C0528,Rafaela Pereira,Rio de Janeiro,RJ,1976-08-14,Pessoa Física
+C0529,Rafaela Nascimento,Campinas,SP,1986-10-19,Pessoa Física
+C0530,Carla Ferreira,Recife,PE,1991-06-05,Pessoa Jurídica
+C0531,Henrique Almeida,Campinas,SP,1981-11-29,Pessoa Física
+C0532,Carla Ribeiro,São Paulo,SP,1989-01-09,Pessoa Jurídica
+C0533,Paulo Santos,Goiânia,GO,1955-11-06,Pessoa Física
+C0534,Paulo Carvalho,Rio de Janeiro,RJ,1984-09-20,Pessoa Física
+C0535,Leonardo Santos,Goiânia,GO,1975-08-12,Pessoa Física
+C0536,Paulo Nascimento,Campinas,SP,1959-03-06,Pessoa Física
+C0537,Juliana Dias,Curitiba,PR,2005-07-22,Pessoa Física
+C0538,Leonardo Araújo,Belo Horizonte,MG,1956-05-28,Pessoa Física
+C0539,Elisa Ribeiro,Campinas,SP,1961-11-26,Pessoa Física
+C0540,Valentina Almeida,Belo Horizonte,MG,2005-11-03,Pessoa Jurídica
+C0541,Karen Ribeiro,Goiânia,GO,1967-07-22,Pessoa Física
+C0542,Eduardo Ferreira,Goiânia,GO,1959-10-26,Pessoa Física
+C0543,Henrique Oliveira,Recife,PE,1985-07-22,Pessoa Jurídica
+C0544,Ana Nascimento,Salvador,BA,1995-06-03,Pessoa Jurídica
+C0545,Lucas Dias,Porto Alegre,RS,1988-09-05,Pessoa Jurídica
+C0546,Caio Nunes,Belo Horizonte,MG,1989-02-05,Pessoa Física
+C0547,João Almeida,Campinas,SP,1961-08-05,Pessoa Física
+C0548,Elisa Ribeiro,Curitiba,PR,1968-11-03,Pessoa Jurídica
+C0549,Lucas Souza,Salvador,BA,1963-03-18,Pessoa Física
+C0550,Olivia Ferreira,Curitiba,PR,1979-03-15,Pessoa Física
+C0551,Carla Costa,Belo Horizonte,MG,1993-08-31,Pessoa Jurídica
+C0552,Thiago Rocha,Goiânia,GO,1991-08-10,Pessoa Física
+C0553,Carla Ferreira,São Paulo,SP,2004-09-20,Pessoa Física
+C0554,Yuri Araújo,Campinas,SP,1989-07-24,Pessoa Física
+C0555,Nicolas Ribeiro,Curitiba,PR,1962-08-07,Pessoa Física
+C0556,Rafaela Costa,Campinas,SP,1989-02-26,Pessoa Física
+C0557,Isabela Lima,Belo Horizonte,MG,1979-01-30,Pessoa Jurídica
+C0558,Carla Costa,Belo Horizonte,MG,1993-12-30,Pessoa Física
+C0559,João Martins,Recife,PE,1961-11-25,Pessoa Física
+C0560,Henrique Martins,Curitiba,PR,1972-07-17,Pessoa Jurídica
+C0561,Elisa Lima,Rio de Janeiro,RJ,1955-08-10,Pessoa Jurídica
+C0562,Helena Mendes,Salvador,BA,1989-01-30,Pessoa Física
+C0563,Karen Carvalho,Fortaleza,CE,1967-03-19,Pessoa Física
+C0564,Yuri Rodrigues,Salvador,BA,1997-12-22,Pessoa Física
+C0565,Mariana Araújo,Belo Horizonte,MG,1981-02-23,Pessoa Jurídica
+C0566,Gustavo Almeida,Campinas,SP,1984-03-27,Pessoa Jurídica
+C0567,Helena Ribeiro,Curitiba,PR,1987-09-30,Pessoa Física
+C0568,Gabriela Nunes,Campinas,SP,2003-12-14,Pessoa Física
+C0569,Ana Gomes,Goiânia,GO,1973-10-22,Pessoa Jurídica
+C0570,Helena Oliveira,Curitiba,PR,1991-09-15,Pessoa Jurídica
+C0571,Beatriz Lima,Belo Horizonte,MG,1976-09-17,Pessoa Física
+C0572,Daniela Carvalho,Belo Horizonte,MG,1988-10-27,Pessoa Física
+C0573,Yuri Martins,,CE,1990-12-16,Pessoa Jurídica
+C0574,Bruno Ferreira,Goiânia,GO,2003-03-03,Pessoa Física
+C0575,Fernanda Almeida,Rio de Janeiro,RJ,1986-11-06,Pessoa Física
+C0576,Bruno Nunes,Campinas,SP,1990-11-07,Pessoa Física
+C0577,Diego Silva,Recife,PE,1963-11-06,Pessoa Física
+C0578,Rafaela Rocha,Porto Alegre,RS,2005-01-22,Pessoa Física
+C0579,Lucas Ribeiro,Fortaleza,CE,1996-07-17,Pessoa Física
+C0580,Ana Martins,Salvador,BA,1964-05-18,Pessoa Física
+C0581,Leonardo Oliveira,Recife,PE,1965-05-31,Pessoa Física
+C0582,João Araújo,Salvador,BA,1995-11-07,Pessoa Física
+C0583,Paulo Ferreira,Goiânia,GO,1997-09-19,Pessoa Física
+C0584,Eduardo Gomes,Fortaleza,CE,1983-08-12,Pessoa Física
+C0585,Bruno Souza,Curitiba,PR,1957-01-10,Pessoa Física
+C0586,Caio Costa,Rio de Janeiro,RJ,1976-11-18,Pessoa Física
+C0587,Felipe Araújo,Goiânia,GO,2005-03-24,Pessoa Jurídica
+C0588,Henrique Ribeiro,Fortaleza,CE,1971-07-20,Pessoa Física
+C0589,Mariana Silva,Recife,PE,1972-09-13,Pessoa Jurídica
+C0590,Nicolas Ribeiro,Campinas,SP,1955-05-26,Pessoa Física
+C0591,Isabela Oliveira,Porto Alegre,RS,1964-02-17,Pessoa Física
+C0592,Karen Rodrigues,Salvador,BA,1996-01-19,Pessoa Física
+C0593,Caio Martins,Curitiba,PR,2002-05-06,Pessoa Física
+C0594,Mariana Mendes,Campinas,SP,1990-03-20,Pessoa Física
+C0595,Lucas Gomes,Salvador,BA,1970-06-24,Pessoa Física
+C0596,Valentina Oliveira,Campinas,SP,1967-01-07,Pessoa Física
+C0597,Henrique Lima,Rio de Janeiro,RJ,1965-06-29,Pessoa Física
+C0598,Daniela Pereira,Salvador,BA,2000-10-29,Pessoa Jurídica
+C0599,Yuri Pereira,Recife,PE,1989-06-04,Pessoa Jurídica
+C0600,Paulo Dias,Belo Horizonte,MG,1970-07-17,Pessoa Física
+C0601,João Pereira,Fortaleza,CE,1971-10-14,Pessoa Física
+C0602,Yuri Santos,Fortaleza,CE,1987-03-18,Pessoa Física
+C0603,Elisa Rodrigues,Fortaleza,CE,1989-06-12,Pessoa Jurídica
+C0604,Caio Martins,Recife,PE,1992-04-15,Pessoa Jurídica
+C0605,Felipe Oliveira,Fortaleza,CE,2005-09-21,Pessoa Física
+C0606,João Santos,Porto Alegre,RS,1979-08-29,Pessoa Física
+C0607,João Costa,Goiânia,GO,1996-01-11,Pessoa Jurídica
+C0608,Rafaela Souza,Goiânia,GO,1965-03-31,Pessoa Física
+C0609,Helena Ferreira,Goiânia,GO,2003-08-18,Pessoa Física
+C0610,Thiago Rodrigues,Fortaleza,CE,1993-02-21,Pessoa Física
+C0611,João Santos,Porto Alegre,RS,1995-05-07,Pessoa Física
+C0612,Igor Oliveira,Salvador,BA,1994-05-23,Pessoa Física
+C0613,Gabriela Nunes,Porto Alegre,RS,1986-06-16,Pessoa Jurídica
+C0614,Yuri Pereira,Belo Horizonte,MG,1973-07-15,Pessoa Física
+C0615,Valentina Ferreira,São Paulo,SP,2002-10-02,Pessoa Física
+C0616,Thiago Costa,Campinas,SP,1984-01-14,Pessoa Física
+C0617,Valentina Nascimento,Curitiba,PR,2001-02-24,Pessoa Física
+C0618,Fernanda Carvalho,Belo Horizonte,MG,1960-04-26,Pessoa Física
+C0619,Daniela Pereira,Belo Horizonte,MG,1977-05-26,Pessoa Física
+C0620,Helena Almeida,Salvador,BA,1990-03-26,Pessoa Jurídica
+C0621,Valentina Nascimento,Belo Horizonte,MG,1992-02-29,Pessoa Jurídica
+C0622,Carla Oliveira,Fortaleza,CE,1991-02-21,Pessoa Física
+C0623,Olivia Martins,Salvador,BA,1984-05-12,Pessoa Física
+C0624,Eduardo Gomes,Rio de Janeiro,RJ,1987-02-20,Pessoa Física
+C0625,Mariana Rodrigues,Goiânia,GO,1993-07-18,Pessoa Física
+C0626,Isabela Araújo,Fortaleza,CE,1980-06-10,Pessoa Física
+C0627,Valentina Pereira,Goiânia,GO,2005-10-16,Pessoa Jurídica
+C0628,Juliana Santos,Salvador,BA,1959-02-14,Pessoa Física
+C0629,Ana Souza,Fortaleza,CE,1969-03-04,Pessoa Jurídica
+C0630,Ana Carvalho,Fortaleza,CE,1973-02-24,Pessoa Física
+C0631,Felipe Nascimento,Curitiba,PR,1963-05-17,Pessoa Física
+C0632,Carla Ferreira,Curitiba,PR,1969-11-06,Pessoa Física
+C0633,Beatriz Lima,Recife,PE,1976-01-03,Pessoa Jurídica
+C0634,Daniela Souza,Rio de Janeiro,RJ,1955-02-05,Pessoa Física
+C0635,Carla Pereira,Fortaleza,CE,1975-04-17,Pessoa Jurídica
+C0636,Ana Araújo,São Paulo,SP,1965-10-26,Pessoa Jurídica
+C0637,Paulo Oliveira,Belo Horizonte,MG,1975-07-17,Pessoa Jurídica
+C0638,Eduardo Souza,Rio de Janeiro,RJ,1964-04-04,Pessoa Física
+C0639,Juliana Lima,Salvador,BA,1967-04-21,Pessoa Jurídica
+C0640,Beatriz Pereira,Belo Horizonte,MG,1961-02-19,Pessoa Física
+C0641,Beatriz Costa,Campinas,SP,1994-06-26,Pessoa Física
+C0642,Beatriz Pereira,Porto Alegre,RS,1991-12-08,Pessoa Jurídica
+C0643,Carla Souza,Porto Alegre,RS,1967-07-24,Pessoa Física
+C0644,Eduardo Ribeiro,Campinas,SP,1986-07-16,Pessoa Jurídica
+C0645,Gustavo Pereira,Salvador,BA,1977-03-25,Pessoa Física
+C0646,Henrique Dias,Rio de Janeiro,RJ,1980-07-24,Pessoa Física
+C0647,Gabriela Rocha,Curitiba,PR,2000-09-17,Pessoa Física
+C0648,João Santos,Recife,PE,1976-06-21,Pessoa Jurídica
+C0649,Diego Almeida,Recife,PE,1999-10-27,Pessoa Física
+C0650,Juliana Silva,Goiânia,GO,1987-05-25,Pessoa Física
+C0651,Mariana Nunes,Belo Horizonte,MG,1992-10-03,Pessoa Física
+C0652,Caio Costa,Goiânia,GO,1997-04-04,Pessoa Física
+C0653,Valentina Oliveira,São Paulo,SP,1956-03-27,Pessoa Física
+C0654,Bruno Santos,Porto Alegre,RS,1990-09-14,Pessoa Física
+C0655,Fernanda Carvalho,Goiânia,GO,1992-12-31,Pessoa Jurídica
+C0656,Beatriz Dias,Rio de Janeiro,RJ,2003-03-27,Pessoa Física
+C0657,Carla Lima,Curitiba,PR,1962-02-02,Pessoa Física
+C0658,Thiago Araújo,Belo Horizonte,MG,1990-01-20,Pessoa Física
+C0659,Daniela Carvalho,Curitiba,PR,1976-05-29,Pessoa Física
+C0660,Carla Carvalho,Porto Alegre,RS,1965-05-28,Pessoa Jurídica
+C0661,Yuri Santos,Campinas,SP,1982-09-30,Pessoa Física
+C0662,Ana Pereira,Rio de Janeiro,RJ,1956-01-07,Pessoa Física
+C0663,Lucas Rocha,Fortaleza,CE,2001-05-27,Pessoa Física
+C0664,Lucas Pereira,Belo Horizonte,MG,1979-02-10,Pessoa Física
+C0665,Karen Carvalho,São Paulo,SP,1979-05-27,Pessoa Física
+C0666,Daniela Nunes,Curitiba,PR,1961-11-30,Pessoa Jurídica
+C0667,Rafaela Ferreira,Fortaleza,CE,1959-12-22,Pessoa Jurídica
+C0668,Felipe Ferreira,Campinas,SP,1969-02-10,Pessoa Física
+C0669,Juliana Nunes,Rio de Janeiro,RJ,1965-05-07,Pessoa Física
+C0670,Ana Santos,Goiânia,GO,1956-02-07,Pessoa Física
+C0671,Paulo Ferreira,São Paulo,SP,1989-05-11,Pessoa Física
+C0672,Leonardo Santos,Belo Horizonte,MG,2004-08-07,Pessoa Jurídica
+C0673,Karen Almeida,Porto Alegre,RS,1992-05-05,Pessoa Física
+C0674,Helena Oliveira,Curitiba,PR,1988-06-12,Pessoa Física
+C0675,Caio Santos,Goiânia,GO,1971-02-02,Pessoa Física
+C0676,Bruno Ribeiro,Goiânia,GO,1961-03-08,Pessoa Jurídica
+C0677,Fernanda Lima,Curitiba,PR,1984-05-12,Pessoa Física
+C0678,Olivia Silva,Goiânia,GO,1988-02-05,Pessoa Física
+C0679,Valentina Lima,Curitiba,PR,1976-10-05,Pessoa Jurídica
+C0680,Valentina Martins,Salvador,BA,1972-07-13,Pessoa Física
+C0681,Ana Carvalho,Belo Horizonte,MG,1957-02-22,Pessoa Física
+C0682,Lucas Silva,Goiânia,GO,1985-01-20,Pessoa Física
+C0683,Igor Lima,Recife,PE,1964-04-29,Pessoa Física
+C0684,Henrique Carvalho,Goiânia,GO,1999-02-21,Pessoa Física
+C0685,Daniela Nascimento,Belo Horizonte,MG,1963-05-07,Pessoa Física
+C0686,Juliana Rocha,Porto Alegre,RS,1992-01-22,Pessoa Física
+C0687,Eduardo Oliveira,Fortaleza,CE,1963-07-29,Pessoa Física
+C0688,Carla Nunes,Recife,PE,2005-12-10,Pessoa Física
+C0689,Caio Pereira,Recife,PE,1976-03-29,Pessoa Física
+C0690,Igor Araújo,Curitiba,PR,1990-04-03,Pessoa Física
+C0691,Olivia Nascimento,Salvador,BA,1975-12-16,Pessoa Física
+C0692,Elisa Nunes,Porto Alegre,RS,1964-10-10,Pessoa Física
+C0693,Felipe Gomes,Rio de Janeiro,RJ,1996-10-23,Pessoa Física
+C0694,Diego Dias,Recife,PE,1987-02-22,Pessoa Física
+C0695,João Gomes,Fortaleza,CE,1978-10-10,Pessoa Física
+C0696,Felipe Lima,Rio de Janeiro,RJ,1958-08-14,Pessoa Física
+C0697,Elisa Oliveira,Salvador,BA,1977-04-08,Pessoa Física
+C0698,Rafaela Santos,Recife,PE,1981-10-23,Pessoa Física
+C0699,Ana Ribeiro,Belo Horizonte,MG,1995-07-27,Pessoa Física
+C0700,Olivia Souza,Rio de Janeiro,RJ,1967-07-17,Pessoa Física
+C0701,Bruno Almeida,São Paulo,SP,1966-09-23,Pessoa Física
+C0702,Lucas Oliveira,Recife,PE,1978-03-22,Pessoa Física
+C0703,Carla Rodrigues,São Paulo,SP,1994-10-13,Pessoa Física
+C0704,Juliana Araújo,Rio de Janeiro,RJ,1965-12-28,Pessoa Física
+C0705,Bruno Costa,Fortaleza,CE,1993-11-10,Pessoa Jurídica
+C0706,Ana Ribeiro,Fortaleza,CE,1993-04-11,Pessoa Física
+C0707,Gabriela Costa,Salvador,BA,1979-09-02,Pessoa Física
+C0708,Juliana Pereira,Fortaleza,CE,1958-02-09,Pessoa Física
+C0709,Paulo Carvalho,Curitiba,PR,2004-05-27,Pessoa Jurídica
+C0710,Carla Nascimento,São Paulo,SP,1989-05-12,Pessoa Física
+C0711,Gabriela Rocha,Recife,PE,1977-05-09,Pessoa Física
+C0712,Gustavo Ferreira,Recife,PE,1998-01-13,Pessoa Jurídica
+C0713,Leonardo Nunes,Salvador,BA,2000-01-27,Pessoa Física
+C0714,Isabela Costa,Recife,PE,1957-05-04,Pessoa Física
+C0715,Henrique Silva,Campinas,SP,1980-03-15,Pessoa Física
+C0716,Rafaela Ferreira,Fortaleza,CE,1975-11-19,Pessoa Física
+C0717,Henrique Almeida,Rio de Janeiro,RJ,1978-11-29,Pessoa Física
+C0718,Valentina Ribeiro,Porto Alegre,RS,1986-10-31,Pessoa Física
+C0719,Henrique Nunes,Belo Horizonte,MG,1983-07-13,Pessoa Física
+C0720,Ana Ferreira,Campinas,SP,2005-12-04,Pessoa Física
+C0721,Gabriela Martins,Campinas,SP,2003-08-21,Pessoa Física
+C0722,Paulo Santos,Belo Horizonte,MG,1963-02-05,Pessoa Física
+C0723,Yuri Almeida,Porto Alegre,RS,1956-10-15,Pessoa Jurídica
+C0724,Karen Mendes,São Paulo,SP,1973-01-27,Pessoa Física
+C0725,Daniela Costa,Salvador,BA,1984-01-12,Pessoa Física
+C0726,Elisa Nunes,São Paulo,SP,1967-09-16,Pessoa Física
+C0727,Igor Ferreira,Goiânia,GO,1961-07-04,Pessoa Física
+C0728,Valentina Souza,Recife,PE,1985-03-12,Pessoa Física
+C0729,Elisa Costa,Salvador,BA,1994-03-12,Pessoa Jurídica
+C0730,Felipe Dias,Salvador,BA,1987-01-05,Pessoa Física
+C0731,Helena Costa,Campinas,SP,1988-12-11,Pessoa Física
+C0732,Elisa Costa,Curitiba,PR,1955-02-28,Pessoa Jurídica
+C0733,Bruno Costa,Campinas,SP,1983-07-20,Pessoa Física
+C0734,Diego Martins,Campinas,SP,1967-08-14,Pessoa Física
+C0735,Henrique Ferreira,Rio de Janeiro,RJ,1983-08-31,Pessoa Física
+C0736,Helena Araújo,Rio de Janeiro,RJ,1995-01-26,Pessoa Física
+C0737,Gabriela Almeida,Curitiba,PR,1961-01-30,Pessoa Física
+C0738,Gustavo Souza,Curitiba,PR,1955-02-11,Pessoa Física
+C0739,Olivia Carvalho,Recife,PE,1969-12-03,Pessoa Jurídica
+C0740,Juliana Ribeiro,Fortaleza,CE,1986-07-06,Pessoa Jurídica
+C0741,Helena Martins,Rio de Janeiro,RJ,1975-03-28,Pessoa Física
+C0742,Carla Santos,Fortaleza,CE,1981-06-16,Pessoa Física
+C0743,Isabela Souza,Salvador,BA,1961-08-28,Pessoa Física
+C0744,Juliana Ribeiro,Belo Horizonte,MG,1969-06-08,Pessoa Física
+C0745,Juliana Oliveira,Goiânia,GO,1985-04-26,Pessoa Jurídica
+C0746,Nicolas Costa,São Paulo,SP,1993-12-14,Pessoa Física
+C0747,Diego Araújo,São Paulo,SP,1973-06-10,Pessoa Física
+C0748,Daniela Dias,Recife,PE,2003-06-16,Pessoa Física
+C0749,João Almeida,Curitiba,PR,1963-08-09,Pessoa Física
+C0750,Valentina Dias,Recife,PE,1999-01-17,Pessoa Física
+C0751,Lucas Silva,São Paulo,SP,1993-05-12,Pessoa Física
+C0752,Helena Mendes,Curitiba,PR,1998-02-03,Pessoa Física
+C0753,Ana Rodrigues,Rio de Janeiro,RJ,1970-04-29,Pessoa Física
+C0754,Paulo Souza,Rio de Janeiro,RJ,1982-08-31,Pessoa Jurídica
+C0755,Paulo Nascimento,Fortaleza,CE,1963-03-06,Pessoa Jurídica
+C0756,Lucas Ribeiro,Belo Horizonte,MG,1988-02-21,Pessoa Física
+C0757,Bruno Nascimento,Fortaleza,CE,1994-06-14,Pessoa Jurídica
+C0758,Henrique Nascimento,Curitiba,PR,2005-08-15,Pessoa Física
+C0759,Fernanda Souza,Belo Horizonte,MG,1962-09-09,Pessoa Física
+C0760,Nicolas Nunes,Goiânia,GO,1975-05-31,Pessoa Física
+C0761,Helena Rocha,Recife,PE,1992-07-22,Pessoa Jurídica
+C0762,Juliana Almeida,Campinas,SP,1997-09-23,Pessoa Física
+C0763,Mariana Santos,Rio de Janeiro,RJ,2000-01-17,Pessoa Física
+C0764,Fernanda Gomes,Rio de Janeiro,RJ,1970-07-05,Pessoa Física
+C0765,Gustavo Rodrigues,Porto Alegre,RS,1966-04-27,Pessoa Física
+C0766,Carla Carvalho,Recife,PE,1973-02-11,Pessoa Física
+C0767,Isabela Araújo,Campinas,SP,1961-01-04,Pessoa Física
+C0768,Thiago Ribeiro,Recife,PE,2004-07-11,Pessoa Física
+C0769,Rafaela Gomes,Curitiba,PR,1956-02-10,Pessoa Jurídica
+C0770,Nicolas Pereira,Rio de Janeiro,RJ,1968-04-18,Pessoa Física
+C0771,Valentina Souza,Rio de Janeiro,RJ,1980-08-31,Pessoa Física
+C0772,Isabela Ribeiro,Recife,PE,1998-07-25,Pessoa Jurídica
+C0773,Felipe Nascimento,São Paulo,SP,1991-02-25,Pessoa Física
+C0774,Yuri Ribeiro,Campinas,SP,1958-06-24,Pessoa Jurídica
+C0775,Daniela Almeida,Salvador,BA,1959-06-04,Pessoa Jurídica
+C0776,Juliana Ferreira,Curitiba,PR,1956-10-24,Pessoa Física
+C0777,João Nascimento,Curitiba,PR,1999-02-08,Pessoa Física
+C0778,Elisa Lima,Porto Alegre,RS,1994-10-02,Pessoa Física
+C0779,Eduardo Carvalho,Curitiba,PR,1963-01-04,Pessoa Física
+C0780,Gabriela Carvalho,Fortaleza,CE,1998-06-18,Pessoa Física
+C0781,Rafaela Costa,São Paulo,SP,1960-11-20,Pessoa Física
+C0782,Mariana Pereira,Goiânia,GO,2002-01-13,Pessoa Física
+C0783,Gabriela Rodrigues,Belo Horizonte,MG,1960-03-03,Pessoa Física
+C0784,Olivia Santos,São Paulo,SP,1987-05-01,Pessoa Física
+C0785,Lucas Gomes,Curitiba,PR,2000-04-25,Pessoa Jurídica
+C0786,Caio Silva,Rio de Janeiro,RJ,1976-09-14,Pessoa Física
+C0787,Yuri Gomes,Fortaleza,CE,1970-12-07,Pessoa Jurídica
+C0788,Thiago Ferreira,Campinas,SP,1985-11-19,Pessoa Física
+C0789,Eduardo Oliveira,Curitiba,PR,1980-07-29,Pessoa Física
+C0790,Bruno Costa,Recife,PE,1974-03-24,Pessoa Física
+C0791,Caio Rodrigues,Porto Alegre,RS,1979-02-21,Pessoa Jurídica
+C0792,Ana Silva,Goiânia,GO,1997-07-14,Pessoa Física
+C0793,Yuri Silva,Belo Horizonte,MG,1975-01-28,Pessoa Física
+C0794,Gustavo Lima,Campinas,SP,1979-09-15,Pessoa Jurídica
+C0795,Igor Ferreira,Recife,PE,1996-03-06,Pessoa Física
+C0796,Olivia Lima,Porto Alegre,RS,2001-09-16,Pessoa Jurídica
+C0797,Diego Silva,Campinas,SP,2000-11-21,Pessoa Física
+C0798,Beatriz Mendes,Goiânia,GO,1980-05-11,Pessoa Física
+C0799,Paulo Oliveira,Rio de Janeiro,RJ,1985-03-03,Pessoa Física
+C0800,Igor Nascimento,Salvador,BA,1978-06-06,Pessoa Física
+C0801,Elisa Rocha,Porto Alegre,RS,1976-07-23,Pessoa Física
+C0802,Mariana Araújo,Campinas,SP,1967-07-22,Pessoa Física
+C0803,João Nascimento,Fortaleza,CE,1992-07-20,Pessoa Jurídica
+C0804,Eduardo Santos,Recife,PE,1972-01-15,Pessoa Física
+C0805,Caio Dias,Porto Alegre,RS,1997-09-05,Pessoa Física
+C0806,João Costa,Goiânia,GO,2005-01-30,Pessoa Física
+C0807,Diego Martins,Curitiba,PR,1966-06-24,Pessoa Física
+C0808,Fernanda Costa,Goiânia,GO,1985-02-10,Pessoa Física
+C0809,Lucas Almeida,Porto Alegre,RS,1982-07-20,Pessoa Jurídica
+C0810,Lucas Nascimento,Salvador,BA,1981-05-19,Pessoa Jurídica
+C0811,Paulo Santos,Rio de Janeiro,RJ,1961-05-22,Pessoa Jurídica
+C0812,Rafaela Souza,Porto Alegre,RS,1989-03-29,Pessoa Física
+C0813,Bruno Pereira,Recife,PE,1967-04-29,Pessoa Física
+C0814,Nicolas Nunes,Salvador,BA,1996-01-19,Pessoa Física
+C0815,Igor Costa,Salvador,BA,1962-04-02,Pessoa Jurídica
+C0816,Beatriz Costa,Salvador,BA,1983-02-12,Pessoa Física
+C0817,Olivia Nascimento,São Paulo,SP,1973-10-14,Pessoa Física
+C0818,Fernanda Costa,Campinas,SP,1998-12-03,Pessoa Física
+C0819,Yuri Carvalho,Belo Horizonte,MG,1993-07-10,Pessoa Jurídica
+C0820,Paulo Ribeiro,Recife,PE,1955-06-02,Pessoa Física
+C0821,Gabriela Ferreira,Goiânia,GO,1956-04-06,Pessoa Física
+C0822,Gabriela Silva,Goiânia,GO,1955-05-16,Pessoa Física
+C0823,Daniela Ferreira,,RS,1982-12-31,Pessoa Física
+C0824,Mariana Rocha,Rio de Janeiro,RJ,1982-06-18,Pessoa Física
+C0825,Helena Santos,Rio de Janeiro,RJ,1981-10-02,Pessoa Física
+C0826,Eduardo Rocha,Fortaleza,CE,2002-01-08,Pessoa Física
+C0827,Juliana Pereira,Recife,PE,1985-09-30,Pessoa Jurídica
+C0828,Fernanda Rodrigues,Salvador,BA,1969-10-16,Pessoa Jurídica
+C0829,Henrique Almeida,São Paulo,SP,1966-10-09,Pessoa Física
+C0830,Valentina Rocha,São Paulo,SP,1970-02-28,Pessoa Física
+C0831,Daniela Santos,Salvador,BA,1988-08-29,Pessoa Física
+C0832,Yuri Santos,Goiânia,GO,1959-04-21,Pessoa Física
+C0833,Bruno Souza,São Paulo,SP,1992-05-22,Pessoa Jurídica
+C0834,Diego Dias,Recife,PE,1977-09-03,Pessoa Jurídica
+C0835,Gabriela Silva,Belo Horizonte,MG,1982-01-05,Pessoa Jurídica
+C0836,Caio Rocha,Rio de Janeiro,RJ,1979-03-22,Pessoa Física
+C0837,Helena Souza,Recife,PE,2000-11-23,Pessoa Física
+C0838,Diego Souza,Curitiba,PR,1999-08-27,Pessoa Física
+C0839,Gabriela Nascimento,Campinas,SP,2001-12-07,Pessoa Física
+C0840,Daniela Carvalho,Salvador,BA,1981-07-01,Pessoa Física
+C0841,Thiago Martins,São Paulo,SP,1973-08-19,Pessoa Jurídica
+C0842,Henrique Silva,Salvador,BA,1956-02-22,Pessoa Física
+C0843,Helena Nunes,Rio de Janeiro,RJ,1999-04-30,Pessoa Física
+C0844,Fernanda Rocha,Rio de Janeiro,RJ,1961-09-25,Pessoa Física
+C0845,Beatriz Almeida,Curitiba,PR,1995-12-23,Pessoa Física
+C0846,Olivia Santos,Curitiba,PR,1963-12-15,Pessoa Física
+C0847,Igor Lima,São Paulo,SP,1987-04-26,Pessoa Física
+C0848,Eduardo Souza,Recife,PE,1963-07-10,Pessoa Física
+C0849,Igor Pereira,São Paulo,SP,1970-04-19,Pessoa Física
+C0850,Juliana Gomes,Salvador,BA,1979-01-26,Pessoa Física
+C0851,Helena Araújo,Salvador,BA,1971-05-29,Pessoa Física
+C0852,Mariana Gomes,Recife,PE,1979-05-22,Pessoa Jurídica
+C0853,Gustavo Carvalho,Fortaleza,CE,1969-12-18,Pessoa Física
+C0854,Daniela Santos,Belo Horizonte,MG,1969-04-20,Pessoa Física
+C0855,Leonardo Nunes,Recife,PE,1998-04-21,Pessoa Jurídica
+C0856,Yuri Ribeiro,Belo Horizonte,MG,1987-03-04,Pessoa Física
+C0857,Paulo Martins,Belo Horizonte,MG,1965-02-17,Pessoa Jurídica
+C0858,Bruno Oliveira,Fortaleza,CE,1978-06-21,Pessoa Física
+C0859,Daniela Rocha,São Paulo,SP,2005-09-09,Pessoa Física
+C0860,Rafaela Rocha,Salvador,BA,1963-07-18,Pessoa Jurídica
+C0861,Paulo Ferreira,Porto Alegre,RS,1989-07-12,Pessoa Física
+C0862,Juliana Mendes,Goiânia,GO,1959-11-24,Pessoa Física
+C0863,Rafaela Martins,Belo Horizonte,MG,1999-06-26,Pessoa Física
+C0864,Fernanda Martins,Rio de Janeiro,RJ,1983-10-07,Pessoa Física
+C0865,Isabela Santos,Salvador,BA,2000-06-24,Pessoa Física
+C0866,Beatriz Ribeiro,Goiânia,GO,1991-03-07,Pessoa Física
+C0867,Olivia Gomes,Rio de Janeiro,RJ,1995-03-15,Pessoa Física
+C0868,Olivia Araújo,Fortaleza,CE,1965-08-25,Pessoa Jurídica
+C0869,Diego Ribeiro,São Paulo,SP,1991-12-29,Pessoa Física
+C0870,Thiago Silva,Goiânia,GO,1963-02-26,Pessoa Física
+C0871,Thiago Rodrigues,Goiânia,GO,1995-12-06,Pessoa Física
+C0872,Helena Santos,Salvador,BA,1974-12-31,Pessoa Jurídica
+C0873,Thiago Mendes,Salvador,BA,1997-06-12,Pessoa Física
+C0874,Diego Souza,Fortaleza,CE,1974-11-23,Pessoa Física
+C0875,Lucas Lima,Salvador,BA,2004-02-19,Pessoa Física
+C0876,Bruno Costa,Rio de Janeiro,RJ,1999-03-06,Pessoa Física
+C0877,Diego Nascimento,Recife,PE,1972-07-29,Pessoa Física
+C0878,Leonardo Ribeiro,Rio de Janeiro,RJ,1974-05-05,Pessoa Jurídica
+C0879,Daniela Araújo,Porto Alegre,RS,1964-09-01,Pessoa Jurídica
+C0880,Leonardo Nunes,São Paulo,SP,1966-01-20,Pessoa Jurídica
+C0881,Caio Nunes,Fortaleza,CE,2000-03-26,Pessoa Física
+C0882,Ana Rocha,Fortaleza,CE,1959-05-11,Pessoa Jurídica
+C0883,Paulo Rocha,Campinas,SP,1970-11-24,Pessoa Física
+C0884,Diego Ribeiro,Belo Horizonte,MG,1983-11-16,Pessoa Jurídica
+C0885,Yuri Almeida,Recife,PE,1979-07-19,Pessoa Jurídica
+C0886,João Gomes,Salvador,BA,1966-12-19,Pessoa Física
+C0887,Yuri Rocha,Recife,PE,1981-10-25,Pessoa Física
+C0888,Beatriz Rodrigues,Goiânia,GO,1973-01-08,Pessoa Física
+C0889,Daniela Lima,Campinas,SP,1985-12-23,Pessoa Física
+C0890,Rafaela Dias,Belo Horizonte,MG,1983-12-03,Pessoa Física
+C0891,Thiago Martins,Salvador,BA,1992-06-14,Pessoa Física
+C0892,Gustavo Silva,Recife,PE,2001-11-23,Pessoa Física
+C0893,Mariana Pereira,São Paulo,SP,1959-10-05,Pessoa Física
+C0894,Isabela Costa,Porto Alegre,RS,1980-09-17,Pessoa Física
+C0895,Helena Santos,Belo Horizonte,MG,1981-06-24,Pessoa Física
+C0896,Bruno Ferreira,Goiânia,GO,1995-08-09,Pessoa Física
+C0897,Igor Dias,Campinas,SP,1975-02-15,Pessoa Jurídica
+C0898,Rafaela Lima,Porto Alegre,RS,1959-03-20,Pessoa Jurídica
+C0899,Nicolas Araújo,Recife,PE,2004-07-14,Pessoa Física
+C0900,Eduardo Nascimento,São Paulo,SP,1973-03-21,Pessoa Jurídica
+C0901,Leonardo Ferreira,Porto Alegre,RS,2004-01-15,Pessoa Física
+C0902,João Gomes,Porto Alegre,RS,1970-12-01,Pessoa Física
+C0903,Felipe Rocha,Belo Horizonte,MG,1965-09-15,Pessoa Jurídica
+C0904,Nicolas Nascimento,São Paulo,SP,2004-12-07,Pessoa Física
+C0905,Felipe Nunes,Belo Horizonte,MG,1977-11-17,Pessoa Física
+C0906,Olivia Pereira,Salvador,BA,1958-08-01,Pessoa Física
+C0907,Yuri Santos,Salvador,BA,1982-01-07,Pessoa Jurídica
+C0908,Thiago Ferreira,Campinas,SP,1961-07-16,Pessoa Física
+C0909,Henrique Costa,Goiânia,GO,2001-09-15,Pessoa Física
+C0910,Felipe Carvalho,Goiânia,GO,2003-09-21,Pessoa Jurídica
+C0911,Lucas Almeida,Rio de Janeiro,RJ,1974-02-21,Pessoa Física
+C0912,Lucas Lima,Salvador,BA,1974-08-07,Pessoa Jurídica
+C0913,Helena Silva,Goiânia,GO,1965-04-17,Pessoa Física
+C0914,Henrique Mendes,Fortaleza,CE,1976-11-15,Pessoa Física
+C0915,Mariana Souza,Salvador,BA,1989-08-14,Pessoa Física
+C0916,Eduardo Lima,Goiânia,GO,1957-03-20,Pessoa Física
+C0917,Gustavo Rocha,Goiânia,GO,1994-12-22,Pessoa Jurídica
+C0918,João Rodrigues,São Paulo,SP,1983-09-27,Pessoa Física
+C0919,Felipe Dias,Rio de Janeiro,RJ,2002-11-02,Pessoa Física
+C0920,Gabriela Rodrigues,Rio de Janeiro,RJ,1993-01-21,Pessoa Física
+C0921,Thiago Carvalho,Porto Alegre,RS,1961-06-21,Pessoa Física
+C0922,Olivia Araújo,São Paulo,SP,1958-05-26,Pessoa Física
+C0923,Bruno Costa,Rio de Janeiro,RJ,1977-08-07,Pessoa Física
+C0924,Helena Almeida,Campinas,SP,1978-03-16,Pessoa Jurídica
+C0925,Olivia Ribeiro,Recife,PE,1993-11-06,Pessoa Física
+C0926,Mariana Souza,São Paulo,SP,2002-12-25,Pessoa Física
+C0927,Carla Nunes,Campinas,SP,1959-01-31,Pessoa Física
+C0928,Leonardo Rocha,Salvador,BA,1964-07-09,Pessoa Física
+C0929,Yuri Oliveira,Curitiba,PR,1980-04-03,Pessoa Jurídica
+C0930,Mariana Silva,Recife,PE,1997-07-10,Pessoa Física
+C0931,Henrique Pereira,Goiânia,GO,1990-01-29,Pessoa Física
+C0932,João Ferreira,Belo Horizonte,MG,1956-01-01,Pessoa Física
+C0933,Bruno Silva,Rio de Janeiro,RJ,1990-05-10,Pessoa Física
+C0934,Gabriela Ferreira,Curitiba,PR,1973-12-30,Pessoa Jurídica
+C0935,Elisa Costa,Goiânia,GO,1971-07-05,Pessoa Física
+C0936,Helena Nascimento,,SP,1972-06-07,Pessoa Física
+C0937,Caio Nunes,Belo Horizonte,MG,1959-11-18,Pessoa Jurídica
+C0938,Carla Lima,Goiânia,GO,1961-01-16,Pessoa Física
+C0939,Gabriela Nunes,Rio de Janeiro,RJ,1998-09-16,Pessoa Física
+C0940,Elisa Almeida,Salvador,BA,1963-12-23,Pessoa Física
+C0941,Carla Rodrigues,Campinas,SP,1983-07-06,Pessoa Jurídica
+C0942,Karen Mendes,Fortaleza,CE,1982-06-04,Pessoa Física
+C0943,Valentina Ferreira,Campinas,SP,1983-05-19,Pessoa Jurídica
+C0944,Ana Araújo,Belo Horizonte,MG,1977-01-31,Pessoa Física
+C0945,Isabela Ferreira,Recife,PE,1967-01-18,Pessoa Física
+C0946,Olivia Gomes,Fortaleza,CE,1987-03-09,Pessoa Física
+C0947,Thiago Souza,Fortaleza,CE,1970-10-08,Pessoa Física
+C0948,Igor Pereira,Curitiba,PR,2003-04-28,Pessoa Física
+C0949,Eduardo Oliveira,Curitiba,PR,1961-10-06,Pessoa Física
+C0950,Beatriz Silva,Goiânia,GO,1991-05-07,Pessoa Física
+C0951,Thiago Nascimento,São Paulo,SP,2003-10-04,Pessoa Jurídica
+C0952,Lucas Ribeiro,Belo Horizonte,MG,1975-01-13,Pessoa Física
+C0953,Olivia Rocha,Belo Horizonte,MG,2000-10-16,Pessoa Física
+C0954,Lucas Rocha,Recife,PE,1955-12-14,Pessoa Física
+C0955,Caio Costa,Campinas,SP,2001-02-15,Pessoa Física
+C0956,Felipe Costa,Fortaleza,CE,2005-10-23,Pessoa Física
+C0957,Lucas Santos,Fortaleza,CE,1974-08-19,Pessoa Jurídica
+C0958,Carla Nascimento,Porto Alegre,RS,1988-02-22,Pessoa Física
+C0959,Caio Rodrigues,São Paulo,SP,2001-06-18,Pessoa Física
+C0960,Paulo Gomes,Recife,PE,1959-03-02,Pessoa Física
+C0961,Diego Rocha,Salvador,BA,1979-07-15,Pessoa Física
+C0962,Thiago Nunes,Campinas,SP,1970-08-06,Pessoa Jurídica
+C0963,Lucas Nunes,Recife,PE,1961-12-25,Pessoa Física
+C0964,Leonardo Almeida,Recife,PE,2001-04-29,Pessoa Jurídica
+C0965,Helena Ferreira,Salvador,BA,1998-09-05,Pessoa Jurídica
+C0966,Ana Rocha,Campinas,SP,1967-06-20,Pessoa Jurídica
+C0967,Henrique Oliveira,Belo Horizonte,MG,2001-02-28,Pessoa Física
+C0968,Elisa Costa,Porto Alegre,RS,1969-02-12,Pessoa Física
+C0969,Daniela Souza,Campinas,SP,1975-08-31,Pessoa Jurídica
+C0970,Eduardo Souza,Salvador,BA,1998-03-14,Pessoa Jurídica
+C0971,Gabriela Nunes,Fortaleza,CE,1969-06-19,Pessoa Jurídica
+C0972,Henrique Santos,São Paulo,SP,1966-06-22,Pessoa Física
+C0973,Beatriz Rocha,Belo Horizonte,MG,1958-07-08,Pessoa Física
+C0974,Felipe Nascimento,São Paulo,SP,1971-02-25,Pessoa Jurídica
+C0975,Valentina Silva,Campinas,SP,1980-06-06,Pessoa Física
+C0976,Olivia Mendes,Porto Alegre,RS,1997-04-17,Pessoa Jurídica
+C0977,Henrique Carvalho,Belo Horizonte,MG,1967-10-21,Pessoa Física
+C0978,Caio Rocha,Campinas,SP,1978-09-24,Pessoa Física
+C0979,Leonardo Gomes,Salvador,BA,1961-03-05,Pessoa Física
+C0980,Mariana Pereira,Recife,PE,1964-09-27,Pessoa Física
+C0981,Rafaela Rocha,Porto Alegre,RS,1992-08-29,Pessoa Física
+C0982,Diego Costa,Campinas,SP,1997-09-10,Pessoa Física
+C0983,Rafaela Souza,Goiânia,GO,1963-05-12,Pessoa Jurídica
+C0984,Juliana Mendes,Belo Horizonte,MG,2003-05-20,Pessoa Física
+C0985,Rafaela Carvalho,Recife,PE,1988-03-24,Pessoa Física
+C0986,Nicolas Almeida,Goiânia,GO,1998-04-03,Pessoa Jurídica
+C0987,Valentina Nunes,Salvador,BA,1963-10-07,Pessoa Jurídica
+C0988,Isabela Martins,Belo Horizonte,MG,1975-11-10,Pessoa Física
+C0989,Yuri Dias,Curitiba,PR,1991-08-30,Pessoa Física
+C0990,Ana Silva,Porto Alegre,RS,2001-11-17,Pessoa Física
+C0991,Ana Ribeiro,Goiânia,GO,1973-06-06,Pessoa Física
+C0992,Lucas Souza,Recife,PE,1968-11-19,Pessoa Jurídica
+C0993,Isabela Nascimento,Campinas,SP,2003-02-05,Pessoa Jurídica
+C0994,Lucas Mendes,Campinas,SP,1979-09-21,Pessoa Jurídica
+C0995,Nicolas Dias,Porto Alegre,RS,2005-01-08,Pessoa Jurídica
+C0996,Lucas Dias,Belo Horizonte,MG,2004-10-13,Pessoa Jurídica
+C0997,João Nunes,Curitiba,PR,1985-11-22,Pessoa Jurídica
+C0998,Igor Souza,Belo Horizonte,MG,1975-08-13,Pessoa Jurídica
+C0999,Diego Rodrigues,Belo Horizonte,MG,2000-08-09,Pessoa Jurídica
+C1000,Gustavo Dias,Salvador,BA,1959-09-02,Pessoa Física
+C1001,Beatriz Silva,Recife,PE,1963-03-04,Pessoa Física
+C1002,Leonardo Mendes,Fortaleza,CE,1994-01-22,Pessoa Física
+C1003,Isabela Almeida,Rio de Janeiro,RJ,1988-04-08,Pessoa Física
+C1004,Bruno Ribeiro,Campinas,SP,1990-12-11,Pessoa Física
+C1005,Bruno Costa,Campinas,SP,1999-05-09,Pessoa Jurídica
+C1006,Gabriela Rocha,São Paulo,SP,1980-08-28,Pessoa Física
+C1007,Gustavo Mendes,São Paulo,SP,2000-10-20,Pessoa Física
+C1008,Felipe Santos,Campinas,SP,1987-04-10,Pessoa Física
+C1009,Felipe Oliveira,São Paulo,SP,1979-10-03,Pessoa Jurídica
+C1010,Caio Ribeiro,Salvador,BA,1991-05-17,Pessoa Física
+C1011,Ana Oliveira,Goiânia,GO,1963-02-02,Pessoa Física
+C1012,Leonardo Nunes,Goiânia,GO,1986-03-25,Pessoa Física
+C1013,Henrique Mendes,Curitiba,PR,1972-06-14,Pessoa Jurídica
+C1014,Valentina Silva,Recife,PE,1978-06-04,Pessoa Física
+C1015,Rafaela Souza,Recife,PE,2005-02-12,Pessoa Física
+C1016,João Araújo,Goiânia,GO,1965-07-01,Pessoa Física
+C1017,Helena Nunes,Goiânia,GO,1977-06-10,Pessoa Jurídica
+C1018,Valentina Martins,Recife,PE,1976-10-28,Pessoa Física
+C1019,Caio Gomes,Fortaleza,CE,1957-06-15,Pessoa Jurídica
+C1020,Isabela Oliveira,Rio de Janeiro,RJ,1989-05-01,Pessoa Física
+C1021,Gustavo Araújo,Porto Alegre,RS,1992-01-01,Pessoa Física
+C1022,Thiago Silva,Goiânia,GO,1978-08-17,Pessoa Física
+C1023,Carla Ribeiro,Curitiba,PR,1985-09-06,Pessoa Física
+C1024,Leonardo Costa,Goiânia,GO,1997-10-02,Pessoa Física
+C1025,Gabriela Nunes,Salvador,BA,1979-02-21,Pessoa Física
+C1026,Paulo Rodrigues,Porto Alegre,RS,1976-01-26,Pessoa Física
+C1027,Gabriela Almeida,Curitiba,PR,1973-03-11,Pessoa Física
+C1028,Lucas Pereira,Campinas,SP,1964-07-27,Pessoa Física
+C1029,Caio Martins,Rio de Janeiro,RJ,1955-08-06,Pessoa Física
+C1030,Lucas Mendes,Fortaleza,CE,1983-04-19,Pessoa Jurídica
+C1031,Igor Nascimento,Campinas,SP,1999-01-12,Pessoa Física
+C1032,Isabela Ribeiro,Goiânia,GO,1974-12-04,Pessoa Física
+C1033,Rafaela Carvalho,São Paulo,SP,1997-11-29,Pessoa Física
+C1034,Lucas Ribeiro,Goiânia,GO,1970-09-06,Pessoa Jurídica
+C1035,Daniela Rocha,Rio de Janeiro,RJ,1996-04-10,Pessoa Física
+C1036,Ana Rodrigues,São Paulo,SP,1989-01-15,Pessoa Física
+C1037,Lucas Mendes,Salvador,BA,1978-04-19,Pessoa Física
+C1038,Isabela Almeida,Goiânia,GO,1979-03-03,Pessoa Jurídica
+C1039,Karen Ferreira,Campinas,SP,1971-07-02,Pessoa Jurídica
+C1040,Gabriela Carvalho,Recife,PE,1988-05-26,Pessoa Física
+C1041,Isabela Gomes,Recife,PE,1971-02-20,Pessoa Física
+C1042,Caio Almeida,Campinas,SP,1963-12-17,Pessoa Física
+C1043,Thiago Carvalho,Porto Alegre,RS,1989-03-03,Pessoa Física
+C1044,Gustavo Pereira,Belo Horizonte,MG,1997-06-07,Pessoa Física
+C1045,Nicolas Martins,Belo Horizonte,MG,1967-01-24,Pessoa Física
+C1046,João Nascimento,Fortaleza,CE,2005-06-07,Pessoa Física
+C1047,Diego Costa,Recife,PE,1960-05-21,Pessoa Física
+C1048,Paulo Souza,Curitiba,PR,1995-05-11,Pessoa Física
+C1049,Lucas Ferreira,Curitiba,PR,2005-04-09,Pessoa Física
+C1050,Ana Carvalho,Salvador,BA,1965-11-16,Pessoa Física
+C1051,Gabriela Nunes,Campinas,SP,2003-04-22,Pessoa Física
+C1052,Lucas Araújo,Curitiba,PR,2000-10-17,Pessoa Jurídica
+C1053,Juliana Oliveira,Fortaleza,CE,1989-03-09,Pessoa Física
+C1054,Beatriz Pereira,Fortaleza,CE,1970-01-13,Pessoa Física
+C1055,Beatriz Mendes,Recife,PE,1991-04-25,Pessoa Física
+C1056,Felipe Araújo,Rio de Janeiro,RJ,1975-06-23,Pessoa Física
+C1057,Beatriz Lima,Salvador,BA,1978-12-30,Pessoa Jurídica
+C1058,Juliana Gomes,Curitiba,PR,1987-08-01,Pessoa Jurídica
+C1059,Felipe Costa,Recife,PE,1957-01-26,Pessoa Física
+C1060,Caio Nascimento,Porto Alegre,RS,1962-03-08,Pessoa Física
+C1061,Mariana Souza,Belo Horizonte,MG,1963-07-29,Pessoa Física
+C1062,Thiago Santos,Fortaleza,CE,1957-05-13,Pessoa Jurídica
+C1063,Fernanda Oliveira,Goiânia,GO,1964-04-28,Pessoa Física
+C1064,Elisa Oliveira,Campinas,SP,1989-12-22,Pessoa Física
+C1065,Henrique Lima,Porto Alegre,RS,1994-10-04,Pessoa Física
+C1066,Rafaela Costa,Belo Horizonte,MG,1957-07-25,Pessoa Física
+C1067,Igor Araújo,Salvador,BA,1997-09-19,Pessoa Jurídica
+C1068,Leonardo Nascimento,Goiânia,GO,2004-03-18,Pessoa Jurídica
+C1069,Daniela Dias,Belo Horizonte,MG,1970-11-19,Pessoa Jurídica
+C1070,Nicolas Rocha,Campinas,SP,2002-11-21,Pessoa Física
+C1071,Paulo Dias,Salvador,BA,1975-05-18,Pessoa Física
+C1072,João Ferreira,Fortaleza,CE,1991-12-25,Pessoa Física
+C1073,João Silva,Belo Horizonte,MG,1955-01-04,Pessoa Física
+C1074,João Martins,Salvador,BA,2003-01-03,Pessoa Física
+C1075,Fernanda Martins,Fortaleza,CE,1981-11-17,Pessoa Física
+C1076,Gustavo Lima,Recife,PE,1975-09-29,Pessoa Física
+C1077,Lucas Rodrigues,Goiânia,GO,1991-12-09,Pessoa Jurídica
+C1078,Henrique Costa,Recife,PE,1989-12-18,Pessoa Jurídica
+C1079,Isabela Oliveira,Porto Alegre,RS,1992-11-17,Pessoa Física
+C1080,Fernanda Mendes,Goiânia,GO,1979-05-23,Pessoa Física
+C1081,Gustavo Nascimento,Goiânia,GO,1992-01-17,Pessoa Física
+C1082,Felipe Pereira,Rio de Janeiro,RJ,1980-12-24,Pessoa Física
+C1083,Yuri Gomes,Fortaleza,CE,1979-06-01,Pessoa Jurídica
+C1084,Karen Silva,Porto Alegre,RS,1968-08-25,Pessoa Física
+C1085,Ana Costa,Goiânia,GO,1964-03-05,Pessoa Física
+C1086,Elisa Gomes,Curitiba,PR,1955-09-26,Pessoa Física
+C1087,Elisa Silva,,RJ,1999-04-13,Pessoa Física
+C1088,Nicolas Lima,Salvador,BA,1999-09-18,Pessoa Física
+C1089,Daniela Santos,Fortaleza,CE,1984-08-17,Pessoa Física
+C1090,Bruno Nascimento,Belo Horizonte,MG,1990-03-16,Pessoa Física
+C1091,Paulo Costa,Goiânia,GO,1972-03-29,Pessoa Física
+C1092,Helena Silva,Recife,PE,1965-12-10,Pessoa Física
+C1093,Fernanda Gomes,Recife,PE,1977-03-05,Pessoa Física
+C1094,Olivia Souza,Porto Alegre,RS,2001-10-02,Pessoa Física
+C1095,Mariana Lima,Fortaleza,CE,1983-12-26,Pessoa Física
+C1096,Eduardo Dias,São Paulo,SP,2001-09-25,Pessoa Física
+C1097,Paulo Lima,Curitiba,PR,1972-10-29,Pessoa Física
+C1098,Igor Rodrigues,São Paulo,SP,1965-02-17,Pessoa Física
+C1099,Karen Silva,Recife,PE,1970-01-06,Pessoa Física
+C1100,Diego Ribeiro,Campinas,SP,1976-10-22,Pessoa Física
+C1101,Valentina Martins,São Paulo,SP,1968-11-26,Pessoa Física
+C1102,Henrique Costa,Rio de Janeiro,RJ,1999-11-07,Pessoa Física
+C1103,Karen Santos,Campinas,SP,1960-05-12,Pessoa Física
+C1104,Daniela Dias,Belo Horizonte,MG,1964-08-20,Pessoa Física
+C1105,Henrique Araújo,Fortaleza,CE,2005-02-03,Pessoa Física
+C1106,Eduardo Rodrigues,Fortaleza,CE,1956-11-30,Pessoa Jurídica
+C1107,Eduardo Pereira,Salvador,BA,1977-06-28,Pessoa Física
+C1108,Daniela Gomes,Fortaleza,CE,2005-02-25,Pessoa Física
+C1109,Daniela Martins,Goiânia,GO,1972-01-10,Pessoa Física
+C1110,Lucas Araújo,Goiânia,GO,1997-01-08,Pessoa Física
+C1111,Leonardo Dias,Campinas,SP,1969-05-21,Pessoa Física
+C1112,Elisa Gomes,Goiânia,GO,1981-07-11,Pessoa Física
+C1113,Lucas Gomes,Goiânia,GO,1955-01-24,Pessoa Jurídica
+C1114,Juliana Silva,Belo Horizonte,MG,1987-08-31,Pessoa Física
+C1115,Eduardo Oliveira,Salvador,BA,2003-05-09,Pessoa Jurídica
+C1116,Rafaela Martins,Porto Alegre,RS,2004-06-22,Pessoa Física
+C1117,João Araújo,Campinas,SP,1991-10-07,Pessoa Física
+C1118,Diego Rocha,Rio de Janeiro,RJ,1960-12-24,Pessoa Física
+C1119,Felipe Santos,Belo Horizonte,MG,1973-02-16,Pessoa Física
+C1120,Gabriela Souza,Fortaleza,CE,1957-11-08,Pessoa Jurídica
+C1121,Rafaela Mendes,Fortaleza,CE,1977-12-17,Pessoa Física
+C1122,Henrique Mendes,Salvador,BA,1961-05-11,Pessoa Física
+C1123,Beatriz Martins,Porto Alegre,RS,1962-03-05,Pessoa Jurídica
+C1124,Lucas Dias,São Paulo,SP,1992-04-25,Pessoa Física
+C1125,Helena Mendes,São Paulo,SP,1978-11-06,Pessoa Física
+C1126,Helena Lima,Rio de Janeiro,RJ,1961-12-28,Pessoa Física
+C1127,Diego Souza,Goiânia,GO,1975-09-22,Pessoa Jurídica
+C1128,Gabriela Rocha,Porto Alegre,RS,1977-04-26,Pessoa Física
+C1129,Eduardo Dias,Goiânia,GO,1992-03-31,Pessoa Física
+C1130,Lucas Gomes,Campinas,SP,1993-04-25,Pessoa Física
+C1131,Gustavo Costa,Belo Horizonte,MG,2004-05-04,Pessoa Jurídica
+C1132,Karen Costa,Goiânia,GO,2002-11-24,Pessoa Jurídica
+C1133,Juliana Araújo,Salvador,BA,2004-05-08,Pessoa Física
+C1134,Nicolas Carvalho,Salvador,BA,1984-01-07,Pessoa Física
+C1135,Thiago Rodrigues,Campinas,SP,1988-08-25,Pessoa Física
+C1136,Olivia Gomes,Salvador,BA,1990-08-16,Pessoa Física
+C1137,João Mendes,São Paulo,SP,1956-06-18,Pessoa Física
+C1138,Ana Lima,Curitiba,PR,1974-11-27,Pessoa Física
+C1139,Ana Nascimento,Salvador,BA,2004-09-02,Pessoa Física
+C1140,Bruno Gomes,Rio de Janeiro,RJ,1986-11-28,Pessoa Física
+C1141,Isabela Ferreira,Belo Horizonte,MG,1977-06-01,Pessoa Física
+C1142,Gustavo Lima,Curitiba,PR,1963-03-31,Pessoa Jurídica
+C1143,Leonardo Rodrigues,Campinas,SP,1961-12-04,Pessoa Física
+C1144,Felipe Martins,Fortaleza,CE,1963-07-22,Pessoa Física
+C1145,Eduardo Nunes,São Paulo,SP,1989-03-25,Pessoa Física
+C1146,Leonardo Araújo,São Paulo,SP,1986-03-19,Pessoa Jurídica
+C1147,Leonardo Souza,Recife,PE,1975-05-05,Pessoa Física
+C1148,Bruno Lima,Recife,PE,2002-01-16,Pessoa Física
+C1149,Thiago Nunes,Salvador,BA,1968-06-02,Pessoa Física
+C1150,Daniela Almeida,Goiânia,GO,1968-09-28,Pessoa Física
+C1151,Olivia Mendes,Recife,PE,2000-04-12,Pessoa Física
+C1152,Nicolas Lima,Porto Alegre,RS,1990-05-18,Pessoa Física
+C1153,Karen Oliveira,Belo Horizonte,MG,1997-09-09,Pessoa Física
+C1154,Mariana Nascimento,Goiânia,GO,1962-08-19,Pessoa Jurídica
+C1155,Nicolas Pereira,Goiânia,GO,1967-02-06,Pessoa Jurídica
+C1156,Gabriela Martins,Goiânia,GO,1990-06-19,Pessoa Física
+C1157,Yuri Rocha,Goiânia,GO,1977-02-02,Pessoa Física
+C1158,Isabela Carvalho,Rio de Janeiro,RJ,1984-01-06,Pessoa Física
+C1159,Caio Carvalho,Rio de Janeiro,RJ,1992-12-30,Pessoa Física
+C1160,Gabriela Araújo,Salvador,BA,1985-11-28,Pessoa Física
+C1161,Felipe Ferreira,Curitiba,PR,1994-09-03,Pessoa Física
+C1162,Bruno Almeida,Fortaleza,CE,1972-11-30,Pessoa Física
+C1163,Fernanda Oliveira,Belo Horizonte,MG,1965-01-30,Pessoa Física
+C1164,Yuri Pereira,Porto Alegre,RS,1980-10-22,Pessoa Física
+C1165,Daniela Souza,Salvador,BA,1982-05-17,Pessoa Jurídica
+C1166,Ana Araújo,Fortaleza,CE,1973-10-01,Pessoa Física
+C1167,Thiago Rocha,Porto Alegre,RS,1978-03-16,Pessoa Jurídica
+C1168,Eduardo Pereira,Campinas,SP,1956-08-25,Pessoa Jurídica
+C1169,Juliana Rocha,Campinas,SP,1958-11-25,Pessoa Física
+C1170,Bruno Lima,Belo Horizonte,MG,1973-01-02,Pessoa Física
+C1171,Olivia Silva,São Paulo,SP,1960-12-22,Pessoa Jurídica
+C1172,Caio Ferreira,Curitiba,PR,1964-09-05,Pessoa Física
+C1173,Igor Ribeiro,Curitiba,PR,1975-09-27,Pessoa Jurídica
+C1174,Daniela Souza,Goiânia,GO,1983-04-20,Pessoa Jurídica
+C1175,Thiago Oliveira,Campinas,SP,1971-09-22,Pessoa Física
+C1176,Olivia Dias,Goiânia,GO,1956-12-05,Pessoa Física
+C1177,Leonardo Rocha,Porto Alegre,RS,1982-05-10,Pessoa Física
+C1178,Mariana Costa,Fortaleza,CE,1956-08-25,Pessoa Física
+C1179,Lucas Lima,Salvador,BA,1976-03-10,Pessoa Física
+C1180,Beatriz Nascimento,São Paulo,SP,1989-09-25,Pessoa Física
+C1181,Isabela Almeida,Goiânia,GO,1968-08-11,Pessoa Física
+C1182,Caio Pereira,Recife,PE,1962-11-16,Pessoa Jurídica
+C1183,Caio Mendes,Goiânia,GO,1975-05-28,Pessoa Jurídica
+C1184,Valentina Pereira,Porto Alegre,RS,1993-04-05,Pessoa Física
+C1185,Karen Gomes,Campinas,SP,2003-08-24,Pessoa Física
+C1186,Beatriz Pereira,Porto Alegre,RS,2003-07-27,Pessoa Física
+C1187,João Rocha,Belo Horizonte,MG,1967-02-18,Pessoa Jurídica
+C1188,Beatriz Nunes,Belo Horizonte,MG,1969-03-06,Pessoa Física
+C1189,Thiago Dias,Rio de Janeiro,RJ,1965-08-15,Pessoa Física
+C1190,Helena Pereira,Salvador,BA,1957-08-24,Pessoa Física
+C1191,Nicolas Lima,Recife,PE,1994-09-29,Pessoa Física
+C1192,Fernanda Rodrigues,Belo Horizonte,MG,1964-07-30,Pessoa Física
+C1193,Ana Mendes,Belo Horizonte,MG,1978-12-10,Pessoa Física
+C1194,Henrique Almeida,Campinas,SP,1957-05-04,Pessoa Física
+C1195,Daniela Martins,Rio de Janeiro,RJ,1967-01-11,Pessoa Jurídica
+C1196,Felipe Ribeiro,Salvador,BA,1999-02-02,Pessoa Jurídica
+C1197,Felipe Rodrigues,Belo Horizonte,MG,1975-04-20,Pessoa Física
+C1198,Fernanda Silva,Recife,PE,1979-03-18,Pessoa Jurídica
+C1199,Eduardo Rodrigues,Porto Alegre,RS,1973-05-09,Pessoa Física
+C1200,Leonardo Gomes,Belo Horizonte,MG,1998-12-15,Pessoa Física
+C1201,Juliana Almeida,Fortaleza,CE,1993-05-11,Pessoa Jurídica
+C1202,Yuri Ribeiro,São Paulo,SP,1983-01-27,Pessoa Jurídica
+C1203,Eduardo Nunes,Campinas,SP,2003-02-06,Pessoa Física
+C1204,Diego Gomes,Goiânia,GO,1995-12-28,Pessoa Física
+C1205,Rafaela Dias,Porto Alegre,RS,1990-06-29,Pessoa Física
+C1206,Mariana Rocha,Goiânia,GO,1959-06-04,Pessoa Física
+C1207,Olivia Ribeiro,Curitiba,PR,1982-04-28,Pessoa Física
+C1208,Felipe Carvalho,Fortaleza,CE,1981-05-31,Pessoa Física
+C1209,Juliana Pereira,Goiânia,GO,1996-08-03,Pessoa Jurídica
+C1210,Eduardo Rocha,Rio de Janeiro,RJ,1965-02-25,Pessoa Física
+C1211,Juliana Dias,Campinas,SP,1967-02-20,Pessoa Jurídica
+C1212,Karen Gomes,Recife,PE,1957-03-27,Pessoa Física
+C1213,Valentina Rodrigues,Fortaleza,CE,1995-10-17,Pessoa Física
+C1214,Karen Costa,Curitiba,PR,1966-01-31,Pessoa Física
+C1215,Daniela Gomes,Rio de Janeiro,RJ,1987-07-24,Pessoa Física
+C1216,Daniela Ribeiro,Goiânia,GO,2000-11-26,Pessoa Física
+C1217,Thiago Ribeiro,Recife,PE,1958-12-09,Pessoa Física
+C1218,Valentina Pereira,Salvador,BA,1969-07-18,Pessoa Física
+C1219,Fernanda Santos,Belo Horizonte,MG,1992-08-22,Pessoa Física
+C1220,Eduardo Gomes,Curitiba,PR,1980-11-27,Pessoa Física
+C1221,Juliana Pereira,Rio de Janeiro,RJ,1973-03-14,Pessoa Física
+C1222,Fernanda Nascimento,Campinas,SP,1956-02-05,Pessoa Jurídica
+C1223,Igor Martins,Fortaleza,CE,2003-10-05,Pessoa Física
+C1224,Juliana Martins,Campinas,SP,1976-05-04,Pessoa Física
+C1225,Caio Martins,Campinas,SP,1995-09-16,Pessoa Jurídica
+C1226,Carla Mendes,Fortaleza,CE,1955-08-04,Pessoa Física
+C1227,Isabela Mendes,Goiânia,GO,2005-01-07,Pessoa Física
+C1228,Felipe Pereira,São Paulo,SP,1959-12-10,Pessoa Física
+C1229,Elisa Santos,São Paulo,SP,1981-10-10,Pessoa Física
+C1230,Bruno Souza,Rio de Janeiro,RJ,1992-05-28,Pessoa Física
+C1231,Caio Lima,Belo Horizonte,MG,2005-06-08,Pessoa Física
+C1232,Eduardo Nunes,Fortaleza,CE,1987-04-25,Pessoa Física
+C1233,Fernanda Lima,,RJ,1983-12-18,Pessoa Física
+C1234,Helena Oliveira,Recife,PE,1993-05-03,Pessoa Física
+C1235,Paulo Pereira,Curitiba,PR,1965-12-12,Pessoa Física
+C1236,Rafaela Carvalho,Salvador,BA,2002-01-25,Pessoa Física
+C1237,Yuri Santos,Porto Alegre,RS,1964-10-21,Pessoa Física
+C1238,Eduardo Mendes,Fortaleza,CE,1980-10-06,Pessoa Jurídica
+C1239,Igor Araújo,Campinas,SP,1978-04-18,Pessoa Física
+C1240,Yuri Nunes,Belo Horizonte,MG,1999-07-14,Pessoa Jurídica
+C1241,Gustavo Costa,Fortaleza,CE,1975-11-17,Pessoa Física
+C1242,Ana Souza,Porto Alegre,RS,1957-02-24,Pessoa Jurídica
+C1243,Eduardo Rodrigues,Rio de Janeiro,RJ,1992-03-13,Pessoa Jurídica
+C1244,Karen Ferreira,São Paulo,SP,2005-04-11,Pessoa Física
+C1245,Beatriz Rodrigues,São Paulo,SP,1980-04-07,Pessoa Física
+C1246,João Lima,Rio de Janeiro,RJ,2000-06-16,Pessoa Física
+C1247,Diego Araújo,São Paulo,SP,1985-08-16,Pessoa Jurídica
+C1248,Yuri Silva,Campinas,SP,1970-10-04,Pessoa Física
+C1249,Helena Araújo,Salvador,BA,1997-12-25,Pessoa Jurídica
+C1250,Beatriz Pereira,São Paulo,SP,1998-03-13,Pessoa Física
+C1251,Juliana Dias,Fortaleza,CE,1985-01-23,Pessoa Jurídica
+C1252,Leonardo Santos,Recife,PE,2001-09-30,Pessoa Física
+C1253,Eduardo Araújo,Campinas,SP,2004-10-22,Pessoa Física
+C1254,Valentina Araújo,Porto Alegre,RS,1986-09-21,Pessoa Física
+C1255,Isabela Silva,Belo Horizonte,MG,1985-06-05,Pessoa Jurídica
+C1256,Helena Costa,Goiânia,GO,1989-12-13,Pessoa Física
+C1257,Diego Lima,Campinas,SP,1983-03-20,Pessoa Física
+C1258,Nicolas Oliveira,Curitiba,PR,1999-08-05,Pessoa Física
+C1259,Olivia Lima,Salvador,BA,1974-05-23,Pessoa Física
+C1260,Diego Ferreira,Belo Horizonte,MG,1958-05-10,Pessoa Física
+C1261,Olivia Rocha,Rio de Janeiro,RJ,1957-03-28,Pessoa Jurídica
+C1262,Elisa Rodrigues,Goiânia,GO,1985-07-06,Pessoa Jurídica
+C1263,João Araújo,Goiânia,GO,1967-11-09,Pessoa Física
+C1264,Caio Pereira,Goiânia,GO,1973-05-29,Pessoa Física
+C1265,Mariana Rocha,Fortaleza,CE,1965-05-23,Pessoa Física
+C1266,Leonardo Santos,Curitiba,PR,1962-10-24,Pessoa Física
+C1267,Juliana Santos,Fortaleza,CE,1964-04-01,Pessoa Física
+C1268,Valentina Lima,São Paulo,SP,1973-10-29,Pessoa Física
+C1269,Gabriela Lima,Porto Alegre,RS,1979-10-27,Pessoa Física
+C1270,Caio Souza,Fortaleza,CE,1979-06-18,Pessoa Física
+C1271,Isabela Souza,Belo Horizonte,MG,1956-05-14,Pessoa Física
+C1272,Thiago Ferreira,Porto Alegre,RS,2004-04-14,Pessoa Física
+C1273,Elisa Lima,Curitiba,PR,1976-12-18,Pessoa Física
+C1274,João Mendes,Rio de Janeiro,RJ,1985-05-22,Pessoa Jurídica
+C1275,Elisa Silva,São Paulo,SP,1997-03-26,Pessoa Física
+C1276,Mariana Santos,Rio de Janeiro,RJ,1962-09-22,Pessoa Jurídica
+C1277,Felipe Mendes,Recife,PE,1994-12-31,Pessoa Física
+C1278,Karen Rodrigues,Curitiba,PR,2002-11-11,Pessoa Física
+C1279,Valentina Pereira,Fortaleza,CE,1963-05-03,Pessoa Jurídica
+C1280,Olivia Lima,Rio de Janeiro,RJ,1996-10-02,Pessoa Jurídica
+C1281,Henrique Pereira,Porto Alegre,RS,1978-02-24,Pessoa Física
+C1282,Felipe Araújo,Recife,PE,1984-02-19,Pessoa Jurídica
+C1283,Ana Oliveira,Fortaleza,CE,1997-08-23,Pessoa Física
+C1284,Paulo Gomes,Salvador,BA,1970-04-28,Pessoa Física
+C1285,Yuri Nunes,Salvador,BA,1966-06-06,Pessoa Física
+C1286,Helena Souza,Recife,PE,1984-03-27,Pessoa Física
+C1287,Thiago Gomes,Curitiba,PR,1990-12-16,Pessoa Jurídica
+C1288,Yuri Almeida,Porto Alegre,RS,2004-02-28,Pessoa Física
+C1289,Mariana Oliveira,Fortaleza,CE,1985-07-26,Pessoa Física
+C1290,Nicolas Carvalho,Campinas,SP,2005-11-20,Pessoa Física
+C1291,Daniela Almeida,Goiânia,GO,1970-07-12,Pessoa Física
+C1292,Helena Martins,Campinas,SP,1965-04-04,Pessoa Jurídica
+C1293,Thiago Souza,Salvador,BA,1994-12-10,Pessoa Física
+C1294,Mariana Oliveira,Curitiba,PR,1964-10-03,Pessoa Jurídica
+C1295,Paulo Santos,Salvador,BA,1963-02-14,Pessoa Física
+C1296,Juliana Nunes,Belo Horizonte,MG,1955-01-07,Pessoa Física
+C1297,Olivia Dias,Belo Horizonte,MG,1981-02-24,Pessoa Jurídica
+C1298,Valentina Gomes,Campinas,SP,1972-07-21,Pessoa Física
+C1299,João Nunes,Salvador,BA,1982-04-28,Pessoa Jurídica
+C1300,Carla Nunes,Salvador,BA,1955-09-24,Pessoa Jurídica
+C1301,Igor Lima,Belo Horizonte,MG,1960-08-07,Pessoa Física
+C1302,Bruno Silva,Goiânia,GO,2005-03-30,Pessoa Física
+C1303,Igor Lima,Rio de Janeiro,RJ,1957-10-18,Pessoa Física
+C1304,Daniela Nunes,Recife,PE,1990-05-16,Pessoa Física
+C1305,Mariana Ribeiro,Recife,PE,1994-01-16,Pessoa Física
+C1306,Paulo Pereira,Belo Horizonte,MG,1971-11-20,Pessoa Jurídica
+C1307,Helena Carvalho,Salvador,BA,1968-11-03,Pessoa Física
+C1308,Elisa Silva,Belo Horizonte,MG,1961-06-08,Pessoa Física
+C1309,Eduardo Martins,Belo Horizonte,MG,1994-03-07,Pessoa Física
+C1310,Elisa Carvalho,Rio de Janeiro,RJ,1995-11-30,Pessoa Jurídica
+C1311,Felipe Gomes,Campinas,SP,2000-09-13,Pessoa Jurídica
+C1312,Helena Gomes,Goiânia,GO,1989-07-07,Pessoa Física
+C1313,Felipe Carvalho,Porto Alegre,RS,1955-09-01,Pessoa Jurídica
+C1314,Daniela Rocha,Porto Alegre,RS,1979-02-26,Pessoa Jurídica
+C1315,Valentina Ferreira,Goiânia,GO,1958-01-01,Pessoa Física
+C1316,Paulo Ferreira,Campinas,SP,1965-02-25,Pessoa Jurídica
+C1317,Elisa Rocha,Rio de Janeiro,RJ,1980-01-26,Pessoa Jurídica
+C1318,Carla Rocha,Goiânia,GO,1962-12-08,Pessoa Física
+C1319,Beatriz Oliveira,Fortaleza,CE,2003-05-17,Pessoa Física
+C1320,Bruno Araújo,Campinas,SP,2002-12-31,Pessoa Física
+C1321,Olivia Rocha,Fortaleza,CE,1997-02-04,Pessoa Física
+C1322,Lucas Lima,Recife,PE,1980-12-11,Pessoa Física
+C1323,Daniela Mendes,São Paulo,SP,1982-04-12,Pessoa Física
+C1324,Beatriz Martins,São Paulo,SP,1970-03-03,Pessoa Física
+C1325,Gustavo Mendes,Curitiba,PR,1957-06-13,Pessoa Física
+C1326,Carla Pereira,Fortaleza,CE,2000-05-11,Pessoa Física
+C1327,Isabela Pereira,Curitiba,PR,1980-03-16,Pessoa Física
+C1328,Ana Souza,Curitiba,PR,1970-08-31,Pessoa Física
+C1329,Lucas Costa,Fortaleza,CE,1978-06-09,Pessoa Física
+C1330,Felipe Rocha,Fortaleza,CE,1957-12-20,Pessoa Física
+C1331,Elisa Mendes,Rio de Janeiro,RJ,1968-10-30,Pessoa Jurídica
+C1332,Fernanda Ribeiro,Recife,PE,1976-05-07,Pessoa Jurídica
+C1333,Gabriela Nunes,Belo Horizonte,MG,1985-12-16,Pessoa Física
+C1334,Fernanda Souza,Curitiba,PR,1959-09-18,Pessoa Física
+C1335,Mariana Martins,Fortaleza,CE,1982-01-14,Pessoa Jurídica
+C1336,Henrique Ribeiro,Goiânia,GO,1989-12-29,Pessoa Jurídica
+C1337,Elisa Rocha,Curitiba,PR,1994-01-01,Pessoa Física
+C1338,Leonardo Gomes,Curitiba,PR,1989-04-09,Pessoa Física
+C1339,Caio Santos,Goiânia,GO,1963-09-26,Pessoa Física
+C1340,Yuri Nascimento,Recife,PE,1985-01-19,Pessoa Física
+C1341,Gustavo Souza,Curitiba,PR,1977-11-28,Pessoa Jurídica
+C1342,Fernanda Almeida,Fortaleza,CE,1972-06-27,Pessoa Física
+C1343,Karen Dias,Belo Horizonte,MG,1955-12-13,Pessoa Física
+C1344,Ana Carvalho,Rio de Janeiro,RJ,1963-10-07,Pessoa Física
+C1345,Lucas Almeida,Fortaleza,CE,1980-06-01,Pessoa Física
+C1346,Bruno Silva,Porto Alegre,RS,1963-04-01,Pessoa Física
+C1347,Caio Rodrigues,Campinas,SP,1965-12-04,Pessoa Física
+C1348,Igor Mendes,Rio de Janeiro,RJ,1966-08-27,Pessoa Jurídica
+C1349,Gustavo Costa,Campinas,SP,1964-12-11,Pessoa Física
+C1350,João Gomes,Curitiba,PR,1961-10-17,Pessoa Jurídica
+C1351,Fernanda Carvalho,Curitiba,PR,1984-01-06,Pessoa Física
+C1352,Fernanda Oliveira,Belo Horizonte,MG,1979-11-17,Pessoa Física
+C1353,Mariana Araújo,Recife,PE,1960-05-22,Pessoa Física
+C1354,Felipe Gomes,Curitiba,PR,1961-03-24,Pessoa Jurídica
+C1355,Yuri Ribeiro,Porto Alegre,RS,1971-01-04,Pessoa Jurídica
+C1356,Elisa Dias,Rio de Janeiro,RJ,1993-09-09,Pessoa Física
+C1357,Beatriz Souza,Campinas,SP,1994-08-13,Pessoa Física
+C1358,Bruno Oliveira,Rio de Janeiro,RJ,1961-04-26,Pessoa Física
+C1359,Ana Martins,Fortaleza,CE,1968-05-09,Pessoa Física
+C1360,Caio Ribeiro,São Paulo,SP,1978-11-26,Pessoa Física
+C1361,Juliana Ribeiro,Salvador,BA,1955-05-02,Pessoa Jurídica
+C1362,Nicolas Ribeiro,Fortaleza,CE,1961-04-16,Pessoa Física
+C1363,Mariana Martins,São Paulo,SP,1965-11-15,Pessoa Física
+C1364,Caio Lima,Salvador,BA,1990-12-10,Pessoa Física
+C1365,Lucas Dias,Rio de Janeiro,RJ,1985-07-05,Pessoa Física
+C1366,Fernanda Lima,Fortaleza,CE,1973-03-22,Pessoa Física
+C1367,Bruno Ribeiro,Goiânia,GO,1972-02-19,Pessoa Física
+C1368,Juliana Souza,Recife,PE,1987-03-26,Pessoa Jurídica
+C1369,Juliana Gomes,Rio de Janeiro,RJ,1971-12-31,Pessoa Física
+C1370,Gabriela Silva,São Paulo,SP,1976-05-24,Pessoa Jurídica
+C1371,Carla Dias,Recife,PE,1982-08-10,Pessoa Jurídica
+C1372,Helena Gomes,Goiânia,GO,1956-06-21,Pessoa Física
+C1373,Bruno Araújo,Salvador,BA,1958-11-03,Pessoa Jurídica
+C1374,Gabriela Rocha,Rio de Janeiro,RJ,1996-02-14,Pessoa Física
+C1375,Henrique Oliveira,Campinas,SP,1958-04-23,Pessoa Física
+C1376,Beatriz Silva,Fortaleza,CE,1997-04-10,Pessoa Física
+C1377,Daniela Pereira,Porto Alegre,RS,1956-04-15,Pessoa Física
+C1378,Juliana Lima,São Paulo,SP,1963-09-24,Pessoa Jurídica
+C1379,Felipe Nunes,Campinas,SP,1960-09-26,Pessoa Física
+C1380,Paulo Mendes,Rio de Janeiro,RJ,1974-10-15,Pessoa Física
+C1381,Nicolas Araújo,Porto Alegre,RS,1991-01-25,Pessoa Física
+C1382,Caio Nunes,Rio de Janeiro,RJ,2003-12-22,Pessoa Física
+C1383,Helena Rodrigues,Salvador,BA,1959-02-02,Pessoa Física
+C1384,Carla Souza,Salvador,BA,1979-07-28,Pessoa Física
+C1385,Felipe Ferreira,Recife,PE,2004-08-25,Pessoa Física
+C1386,Henrique Nunes,Fortaleza,CE,1958-08-26,Pessoa Física
+C1387,Gustavo Mendes,Rio de Janeiro,RJ,1988-09-29,Pessoa Física
+C1388,Juliana Martins,São Paulo,SP,1962-03-30,Pessoa Física
+C1389,Felipe Oliveira,São Paulo,SP,1980-06-15,Pessoa Jurídica
+C1390,Daniela Pereira,Fortaleza,CE,1973-06-30,Pessoa Física
+C1391,Rafaela Gomes,Curitiba,PR,1991-12-19,Pessoa Física
+C1392,Yuri Santos,Belo Horizonte,MG,1971-02-24,Pessoa Jurídica
+C1393,Carla Lima,Campinas,SP,1986-03-17,Pessoa Jurídica
+C1394,Thiago Almeida,São Paulo,SP,1972-03-20,Pessoa Física
+C1395,Diego Mendes,Goiânia,GO,1987-06-20,Pessoa Física
+C1396,Fernanda Rodrigues,Fortaleza,CE,1979-10-19,Pessoa Física
+C1397,Diego Pereira,Porto Alegre,RS,1997-07-24,Pessoa Jurídica
+C1398,Felipe Santos,Belo Horizonte,MG,1959-11-06,Pessoa Física
+C1399,Gabriela Carvalho,Curitiba,PR,1977-07-21,Pessoa Física
+C1400,Gustavo Gomes,Campinas,SP,1958-11-20,Pessoa Física
+C1401,Leonardo Dias,São Paulo,SP,1970-10-12,Pessoa Física
+C1402,Paulo Rocha,São Paulo,SP,1965-05-31,Pessoa Física
+C1403,Eduardo Gomes,Porto Alegre,RS,1984-03-30,Pessoa Jurídica
+C1404,Eduardo Araújo,Porto Alegre,RS,1975-08-22,Pessoa Física
+C1405,Henrique Souza,Salvador,BA,1976-04-09,Pessoa Jurídica
+C1406,Mariana Almeida,Porto Alegre,RS,1961-08-06,Pessoa Jurídica
+C1407,Paulo Santos,Campinas,SP,1994-02-07,Pessoa Física
+C1408,Leonardo Mendes,Porto Alegre,RS,1995-10-27,Pessoa Física
+C1409,Lucas Pereira,Recife,PE,1996-01-25,Pessoa Física
+C1410,Isabela Rodrigues,Salvador,BA,1985-02-18,Pessoa Física
+C1411,Daniela Nunes,São Paulo,SP,1960-05-08,Pessoa Física
+C1412,Diego Gomes,Belo Horizonte,MG,1996-02-21,Pessoa Jurídica
+C1413,Fernanda Araújo,Belo Horizonte,MG,1974-09-22,Pessoa Física
+C1414,Felipe Mendes,Campinas,SP,1970-03-31,Pessoa Física
+C1415,Nicolas Rocha,Rio de Janeiro,RJ,1998-11-21,Pessoa Física
+C1416,Paulo Gomes,Campinas,SP,1980-01-17,Pessoa Física
+C1417,Eduardo Almeida,Recife,PE,1977-03-26,Pessoa Física
+C1418,Valentina Almeida,Recife,PE,1968-05-13,Pessoa Física
+C1419,Bruno Santos,Recife,PE,1997-03-23,Pessoa Física
+C1420,Rafaela Ribeiro,Recife,PE,1997-12-30,Pessoa Física
+C1421,Paulo Almeida,Fortaleza,CE,1962-06-15,Pessoa Física
+C1422,Gabriela Pereira,Recife,PE,1987-02-26,Pessoa Física
+C1423,Beatriz Oliveira,Porto Alegre,RS,1956-06-05,Pessoa Jurídica
+C1424,Felipe Gomes,Curitiba,PR,1957-03-10,Pessoa Jurídica
+C1425,Fernanda Pereira,Fortaleza,CE,1991-05-14,Pessoa Física
+C1426,Beatriz Gomes,Salvador,BA,1955-02-14,Pessoa Física
+C1427,Juliana Araújo,Recife,PE,2002-08-19,Pessoa Física
+C1428,Nicolas Nascimento,Curitiba,PR,2003-08-31,Pessoa Física
+C1429,Yuri Araújo,Rio de Janeiro,RJ,1959-12-02,Pessoa Física
+C1430,Diego Ribeiro,São Paulo,SP,1987-10-19,Pessoa Jurídica
+C1431,Bruno Ferreira,,SP,1987-11-16,Pessoa Física
+C1432,Daniela Oliveira,Goiânia,GO,2005-04-22,Pessoa Física
+C1433,Karen Almeida,,MG,2003-05-31,Pessoa Física
+C1434,Eduardo Nunes,Fortaleza,CE,1973-10-27,Pessoa Física
+C1435,Lucas Nascimento,Salvador,BA,2000-03-05,Pessoa Jurídica
+C1436,Bruno Oliveira,Curitiba,PR,1988-06-12,Pessoa Física
+C1437,Paulo Rocha,Fortaleza,CE,2002-04-02,Pessoa Física
+C1438,Daniela Dias,Fortaleza,CE,2002-10-21,Pessoa Física
+C1439,Yuri Ferreira,Fortaleza,CE,1960-11-20,Pessoa Física
+C1440,Carla Oliveira,Fortaleza,CE,1990-01-18,Pessoa Física
+C1441,Carla Souza,Curitiba,PR,1969-10-13,Pessoa Física
+C1442,Daniela Pereira,Rio de Janeiro,RJ,1999-07-12,Pessoa Física
+C1443,Rafaela Silva,Porto Alegre,RS,1981-04-20,Pessoa Jurídica
+C1444,Leonardo Pereira,Goiânia,GO,1997-07-07,Pessoa Física
+C1445,Olivia Silva,Recife,PE,1981-02-25,Pessoa Física
+C1446,Ana Almeida,Rio de Janeiro,RJ,2001-08-13,Pessoa Física
+C1447,Valentina Araújo,Recife,PE,1984-04-10,Pessoa Jurídica
+C1448,Caio Rocha,Campinas,SP,2004-03-16,Pessoa Jurídica
+C1449,João Nunes,Fortaleza,CE,1966-11-02,Pessoa Física
+C1450,Gustavo Nascimento,Belo Horizonte,MG,1975-05-07,Pessoa Jurídica
+C1451,João Santos,Salvador,BA,1968-04-22,Pessoa Física
+C1452,Olivia Costa,Curitiba,PR,1969-06-04,Pessoa Física
+C1453,Felipe Pereira,Belo Horizonte,MG,1969-06-19,Pessoa Física
+C1454,Bruno Araújo,Rio de Janeiro,RJ,1966-05-07,Pessoa Jurídica
+C1455,Lucas Costa,Curitiba,PR,1973-05-28,Pessoa Física
+C1456,Lucas Pereira,Salvador,BA,1988-06-15,Pessoa Jurídica
+C1457,Felipe Dias,Goiânia,GO,1982-01-20,Pessoa Física
+C1458,Mariana Martins,São Paulo,SP,1968-01-16,Pessoa Jurídica
+C1459,Elisa Silva,Salvador,BA,2003-12-31,Pessoa Física
+C1460,Paulo Lima,Curitiba,PR,1968-03-12,Pessoa Jurídica
+C1461,Daniela Souza,Salvador,BA,1997-12-21,Pessoa Física
+C1462,Caio Dias,Belo Horizonte,MG,1965-06-26,Pessoa Física
+C1463,Mariana Mendes,São Paulo,SP,1974-10-08,Pessoa Jurídica
+C1464,Carla Araújo,Salvador,BA,1959-12-09,Pessoa Física
+C1465,Rafaela Almeida,Campinas,SP,1979-12-08,Pessoa Física
+C1466,Carla Dias,São Paulo,SP,1994-12-18,Pessoa Física
+C1467,Mariana Rodrigues,Goiânia,GO,1999-01-01,Pessoa Física
+C1468,Yuri Rocha,Campinas,SP,1960-01-11,Pessoa Física
+C1469,Elisa Carvalho,Recife,PE,1988-02-29,Pessoa Jurídica
+C1470,Ana Lima,Salvador,BA,1985-12-11,Pessoa Física
+C1471,Olivia Dias,Curitiba,PR,1962-11-10,Pessoa Física
+C1472,Eduardo Carvalho,Fortaleza,CE,1994-09-12,Pessoa Física
+C1473,Gustavo Carvalho,Belo Horizonte,MG,1992-02-28,Pessoa Física
+C1474,Yuri Oliveira,Campinas,SP,1967-11-20,Pessoa Física
+C1475,Paulo Rocha,Curitiba,PR,1985-02-02,Pessoa Física
+C1476,Fernanda Ribeiro,Campinas,SP,1962-12-08,Pessoa Física
+C1477,Beatriz Nascimento,Recife,PE,1992-03-09,Pessoa Física
+C1478,Olivia Nunes,Goiânia,GO,1967-04-14,Pessoa Física
+C1479,Helena Ribeiro,Belo Horizonte,MG,1980-12-20,Pessoa Jurídica
+C1480,Helena Lima,São Paulo,SP,1982-04-07,Pessoa Jurídica
+C1481,Eduardo Gomes,Goiânia,GO,1975-02-22,Pessoa Física
+C1482,Elisa Nascimento,São Paulo,SP,1981-12-05,Pessoa Jurídica
+C1483,Beatriz Lima,Rio de Janeiro,RJ,1992-06-04,Pessoa Física
+C1484,Leonardo Almeida,Fortaleza,CE,1957-07-21,Pessoa Física
+C1485,Paulo Oliveira,Curitiba,PR,1987-06-16,Pessoa Jurídica
+C1486,Nicolas Nascimento,,SP,1997-09-15,Pessoa Física
+C1487,Rafaela Nunes,Salvador,BA,1956-07-28,Pessoa Física
+C1488,Valentina Santos,Belo Horizonte,MG,1968-02-10,Pessoa Física
+C1489,Juliana Pereira,Fortaleza,CE,1987-01-23,Pessoa Física
+C1490,Isabela Ferreira,São Paulo,SP,1992-08-20,Pessoa Física
+C1491,João Lima,São Paulo,SP,2002-07-07,Pessoa Física
+C1492,Gabriela Costa,Goiânia,GO,1963-06-24,Pessoa Física
+C1493,Karen Araújo,Goiânia,GO,1982-01-04,Pessoa Física
+C1494,Diego Dias,Salvador,BA,1986-07-19,Pessoa Física
+C1495,Elisa Rocha,São Paulo,SP,1980-03-31,Pessoa Física
+C1496,Nicolas Araújo,Fortaleza,CE,1969-08-17,Pessoa Física
+C1497,Elisa Rocha,Porto Alegre,RS,1974-11-02,Pessoa Física
+C1498,Yuri Rocha,Goiânia,GO,2002-09-26,Pessoa Física
+C1499,Olivia Oliveira,Recife,PE,1965-06-16,Pessoa Física
+C1500,Paulo Ferreira,São Paulo,SP,1982-12-14,Pessoa Física
+C1501,Helena Gomes,Belo Horizonte,MG,2001-12-06,Pessoa Física
+C1502,Daniela Lima,Belo Horizonte,MG,1957-07-31,Pessoa Física
+C1503,Elisa Pereira,Porto Alegre,RS,1975-04-30,Pessoa Física
+C1504,Gabriela Pereira,Belo Horizonte,MG,1962-01-19,Pessoa Jurídica
+C1505,Carla Silva,Rio de Janeiro,RJ,1998-06-12,Pessoa Jurídica
+C1506,Gabriela Souza,São Paulo,SP,1957-12-10,Pessoa Física
+C1507,Diego Nascimento,Fortaleza,CE,1958-11-19,Pessoa Física
+C1508,Caio Silva,Curitiba,PR,1963-08-29,Pessoa Física
+C1509,Gabriela Nunes,Campinas,SP,1972-12-11,Pessoa Física
+C1510,Ana Oliveira,Salvador,BA,1968-01-22,Pessoa Física
+C1511,Lucas Ferreira,Campinas,SP,1969-05-28,Pessoa Física
+C1512,Valentina Oliveira,Goiânia,GO,1963-11-22,Pessoa Física
+C1513,Gabriela Rodrigues,Goiânia,GO,1980-04-14,Pessoa Física
+C1514,Ana Souza,Goiânia,GO,1974-03-14,Pessoa Jurídica
+C1515,Daniela Nunes,Salvador,BA,1971-08-11,Pessoa Jurídica
+C1516,Felipe Ferreira,Rio de Janeiro,RJ,1989-01-21,Pessoa Jurídica
+C1517,Rafaela Almeida,Porto Alegre,RS,1991-07-26,Pessoa Física
+C1518,Diego Gomes,Salvador,BA,1964-11-23,Pessoa Física
+C1519,Fernanda Ferreira,Fortaleza,CE,1980-11-11,Pessoa Física
+C1520,Karen Martins,Rio de Janeiro,RJ,1965-05-19,Pessoa Jurídica
+C1521,Olivia Mendes,Curitiba,PR,1982-12-28,Pessoa Jurídica
+C1522,Thiago Carvalho,Porto Alegre,RS,1981-01-26,Pessoa Jurídica
+C1523,Igor Oliveira,Porto Alegre,RS,1997-09-03,Pessoa Física
+C1524,Ana Martins,Belo Horizonte,MG,1964-06-08,Pessoa Jurídica
+C1525,Rafaela Oliveira,Fortaleza,CE,1965-09-11,Pessoa Física
+C1526,Mariana Nunes,Recife,PE,1964-02-16,Pessoa Física
+C1527,Lucas Rodrigues,Rio de Janeiro,RJ,1985-05-19,Pessoa Física
+C1528,Igor Ribeiro,Campinas,SP,1966-01-05,Pessoa Física
+C1529,Eduardo Martins,Recife,PE,1979-12-27,Pessoa Física
+C1530,Lucas Martins,Recife,PE,1991-04-14,Pessoa Jurídica
+C1531,Isabela Pereira,Goiânia,GO,1995-10-15,Pessoa Física
+C1532,Isabela Martins,Rio de Janeiro,RJ,1999-08-12,Pessoa Física
+C1533,Ana Souza,Belo Horizonte,MG,1959-09-28,Pessoa Física
+C1534,Caio Silva,Fortaleza,CE,1971-01-25,Pessoa Jurídica
+C1535,Caio Araújo,Campinas,SP,1968-09-13,Pessoa Física
+C1536,Yuri Souza,Campinas,SP,1961-11-12,Pessoa Jurídica
+C1537,Gabriela Lima,Fortaleza,CE,1999-09-02,Pessoa Jurídica
+C1538,Isabela Dias,Goiânia,GO,1985-10-29,Pessoa Física
+C1539,Nicolas Souza,São Paulo,SP,1989-06-01,Pessoa Jurídica
+C1540,Igor Ribeiro,Salvador,BA,1994-09-14,Pessoa Jurídica
+C1541,Bruno Costa,São Paulo,SP,2004-12-09,Pessoa Física
+C1542,Paulo Carvalho,Belo Horizonte,MG,1967-01-24,Pessoa Física
+C1543,Paulo Souza,Recife,PE,1999-01-04,Pessoa Jurídica
+C1544,Thiago Costa,Fortaleza,CE,2000-06-16,Pessoa Física
+C1545,Isabela Martins,Recife,PE,1988-11-22,Pessoa Física
+C1546,Karen Santos,Curitiba,PR,1957-07-11,Pessoa Física
+C1547,Helena Ferreira,Belo Horizonte,MG,1986-04-19,Pessoa Física
+C1548,Mariana Souza,Salvador,BA,1993-05-30,Pessoa Física
+C1549,Nicolas Ferreira,Salvador,BA,1960-01-24,Pessoa Física
+C1550,Henrique Lima,Porto Alegre,RS,1962-08-15,Pessoa Física
+C1551,Diego Araújo,Curitiba,PR,1970-03-26,Pessoa Física
+C1552,Karen Santos,Goiânia,GO,1996-05-08,Pessoa Jurídica
+C1553,Rafaela Carvalho,Campinas,SP,1978-12-02,Pessoa Física
+C1554,Valentina Silva,Fortaleza,CE,1983-05-25,Pessoa Jurídica
+C1555,Mariana Araújo,Campinas,SP,1963-10-08,Pessoa Jurídica
+C1556,Daniela Rodrigues,Rio de Janeiro,RJ,1985-02-20,Pessoa Jurídica
+C1557,Gustavo Araújo,Goiânia,GO,1969-12-13,Pessoa Física
+C1558,Nicolas Rodrigues,Salvador,BA,1999-08-02,Pessoa Física
+C1559,Gabriela Lima,Goiânia,GO,1978-10-15,Pessoa Física
+C1560,Valentina Ribeiro,Curitiba,PR,1975-04-07,Pessoa Física
+C1561,Diego Nunes,Campinas,SP,1985-03-21,Pessoa Física
+C1562,Valentina Rocha,Rio de Janeiro,RJ,1997-08-21,Pessoa Jurídica
+C1563,Lucas Oliveira,Porto Alegre,RS,1982-01-29,Pessoa Física
+C1564,Caio Dias,Recife,PE,1983-02-10,Pessoa Física
+C1565,Mariana Nascimento,Recife,PE,2001-03-27,Pessoa Jurídica
+C1566,Felipe Silva,Goiânia,GO,2001-04-24,Pessoa Física
+C1567,Paulo Rodrigues,Campinas,SP,1996-12-03,Pessoa Física
+C1568,Gustavo Mendes,Goiânia,GO,1993-11-29,Pessoa Física
+C1569,Gabriela Ferreira,Goiânia,GO,1996-06-28,Pessoa Física
+C1570,Elisa Lima,Porto Alegre,RS,1994-01-22,Pessoa Jurídica
+C1571,Igor Oliveira,Salvador,BA,1973-04-06,Pessoa Jurídica
+C1572,Helena Lima,Curitiba,PR,1969-05-29,Pessoa Física
+C1573,Henrique Ribeiro,Campinas,SP,1976-05-24,Pessoa Física
+C1574,Gabriela Silva,Belo Horizonte,MG,1977-01-12,Pessoa Física
+C1575,Paulo Dias,Fortaleza,CE,1994-02-16,Pessoa Jurídica
+C1576,Gabriela Costa,São Paulo,SP,1979-06-20,Pessoa Física
+C1577,Isabela Nascimento,São Paulo,SP,2004-05-28,Pessoa Física
+C1578,Eduardo Martins,São Paulo,SP,1956-10-14,Pessoa Física
+C1579,Karen Mendes,Rio de Janeiro,RJ,1981-09-25,Pessoa Física
+C1580,Juliana Ferreira,Recife,PE,1963-02-07,Pessoa Jurídica
+C1581,Henrique Souza,Belo Horizonte,MG,1999-11-18,Pessoa Física
+C1582,Caio Nunes,Goiânia,GO,2002-02-14,Pessoa Física
+C1583,Juliana Oliveira,Fortaleza,CE,1976-05-11,Pessoa Física
+C1584,Karen Nunes,Salvador,BA,1989-12-25,Pessoa Física
+C1585,Gabriela Pereira,Recife,PE,1964-08-01,Pessoa Física
+C1586,Isabela Gomes,Porto Alegre,RS,1991-08-21,Pessoa Física
+C1587,Bruno Martins,Campinas,SP,2002-11-10,Pessoa Física
+C1588,Karen Dias,Rio de Janeiro,RJ,1993-01-07,Pessoa Jurídica
+C1589,Isabela Pereira,Porto Alegre,RS,1987-07-26,Pessoa Jurídica
+C1590,Helena Lima,Salvador,BA,1956-11-21,Pessoa Física
+C1591,Daniela Almeida,São Paulo,SP,1977-09-11,Pessoa Jurídica
+C1592,Beatriz Ferreira,Curitiba,PR,1965-12-13,Pessoa Física
+C1593,Mariana Silva,Fortaleza,CE,1990-04-04,Pessoa Física
+C1594,Carla Almeida,Curitiba,PR,1981-09-06,Pessoa Física
+C1595,Leonardo Gomes,Belo Horizonte,MG,1983-06-16,Pessoa Jurídica
+C1596,Isabela Oliveira,São Paulo,SP,1999-02-10,Pessoa Jurídica
+C1597,Leonardo Araújo,Recife,PE,1992-11-22,Pessoa Física
+C1598,Daniela Nascimento,Belo Horizonte,MG,2000-06-04,Pessoa Física
+C1599,Nicolas Mendes,Salvador,BA,2004-02-20,Pessoa Física
+C1600,Daniela Silva,Fortaleza,CE,1959-09-04,Pessoa Física
+C1601,Gustavo Pereira,Fortaleza,CE,1955-04-11,Pessoa Jurídica
+C1602,Beatriz Lima,Porto Alegre,RS,1983-02-23,Pessoa Física
+C1603,Felipe Almeida,Rio de Janeiro,RJ,2001-04-29,Pessoa Física
+C1604,Caio Carvalho,Campinas,SP,1983-08-28,Pessoa Jurídica
+C1605,Igor Pereira,Fortaleza,CE,1978-05-21,Pessoa Física
+C1606,Helena Araújo,Campinas,SP,1980-04-12,Pessoa Física
+C1607,Nicolas Ferreira,Rio de Janeiro,RJ,1971-04-27,Pessoa Jurídica
+C1608,Helena Nunes,Recife,PE,1975-02-20,Pessoa Física
+C1609,Leonardo Dias,São Paulo,SP,1975-07-09,Pessoa Física
+C1610,Gabriela Nascimento,Fortaleza,CE,1970-02-20,Pessoa Física
+C1611,Yuri Carvalho,Recife,PE,1978-05-04,Pessoa Física
+C1612,Lucas Costa,Rio de Janeiro,RJ,2005-11-21,Pessoa Física
+C1613,Daniela Rocha,São Paulo,SP,1994-01-15,Pessoa Jurídica
+C1614,Diego Almeida,Fortaleza,CE,1973-03-23,Pessoa Física
+C1615,João Martins,Curitiba,PR,1989-04-11,Pessoa Física
+C1616,Igor Rodrigues,Recife,PE,1974-05-04,Pessoa Física
+C1617,Nicolas Costa,Porto Alegre,RS,1991-08-26,Pessoa Física
+C1618,João Nascimento,São Paulo,SP,1976-02-16,Pessoa Jurídica
+C1619,Lucas Nunes,Porto Alegre,RS,1996-02-08,Pessoa Física
+C1620,Paulo Pereira,São Paulo,SP,1984-01-01,Pessoa Jurídica
+C1621,Daniela Ribeiro,Porto Alegre,RS,1992-12-22,Pessoa Física
+C1622,Diego Dias,Rio de Janeiro,RJ,1960-04-09,Pessoa Física
+C1623,Leonardo Almeida,Salvador,BA,1997-04-01,Pessoa Física
+C1624,Caio Mendes,Campinas,SP,1959-01-31,Pessoa Física
+C1625,Rafaela Mendes,Curitiba,PR,1989-03-05,Pessoa Física
+C1626,Caio Ferreira,Recife,PE,1966-11-12,Pessoa Física
+C1627,Felipe Nascimento,Campinas,SP,1970-03-29,Pessoa Jurídica
+C1628,Juliana Gomes,Salvador,BA,1966-11-01,Pessoa Física
+C1629,Daniela Rocha,Salvador,BA,1993-11-03,Pessoa Física
+C1630,Diego Araújo,Curitiba,PR,1958-12-18,Pessoa Física
+C1631,Igor Nascimento,Fortaleza,CE,1987-05-08,Pessoa Jurídica
+C1632,Juliana Nascimento,Curitiba,PR,1978-08-30,Pessoa Física
+C1633,Juliana Costa,Recife,PE,1983-04-23,Pessoa Jurídica
+C1634,Thiago Gomes,Belo Horizonte,MG,1959-10-10,Pessoa Física
+C1635,Bruno Almeida,Belo Horizonte,MG,1971-06-07,Pessoa Física
+C1636,Isabela Costa,Fortaleza,CE,1996-11-28,Pessoa Jurídica
+C1637,Juliana Martins,Rio de Janeiro,RJ,1958-08-29,Pessoa Jurídica
+C1638,Daniela Dias,Salvador,BA,1998-07-13,Pessoa Jurídica
+C1639,Diego Pereira,Fortaleza,CE,1966-02-03,Pessoa Física
+C1640,Gabriela Lima,Rio de Janeiro,RJ,1971-03-17,Pessoa Física
+C1641,Helena Nascimento,Goiânia,GO,2005-07-13,Pessoa Física
+C1642,Ana Rocha,Campinas,SP,1971-03-14,Pessoa Jurídica
+C1643,Henrique Martins,Rio de Janeiro,RJ,1963-06-18,Pessoa Física
+C1644,João Souza,São Paulo,SP,1990-05-13,Pessoa Física
+C1645,Leonardo Souza,Campinas,SP,1984-01-10,Pessoa Física
+C1646,Carla Gomes,São Paulo,SP,1998-01-18,Pessoa Jurídica
+C1647,Yuri Silva,Curitiba,PR,1984-07-21,Pessoa Física
+C1648,Olivia Araújo,Campinas,SP,1966-08-08,Pessoa Física
+C1649,Gustavo Lima,São Paulo,SP,1983-12-29,Pessoa Física
+C1650,Thiago Mendes,Rio de Janeiro,RJ,1989-03-20,Pessoa Física
+C1651,Isabela Costa,Recife,PE,1976-07-15,Pessoa Jurídica
+C1652,Ana Rodrigues,,RJ,1969-08-14,Pessoa Jurídica
+C1653,João Pereira,Recife,PE,1965-10-26,Pessoa Física
+C1654,Gustavo Carvalho,Fortaleza,CE,1982-10-27,Pessoa Física
+C1655,Caio Souza,Salvador,BA,1987-12-19,Pessoa Física
+C1656,Olivia Ribeiro,Fortaleza,CE,1997-09-28,Pessoa Física
+C1657,Yuri Carvalho,Campinas,SP,1963-02-04,Pessoa Jurídica
+C1658,Yuri Costa,Salvador,BA,1993-12-11,Pessoa Jurídica
+C1659,Bruno Rocha,Rio de Janeiro,RJ,1985-08-29,Pessoa Jurídica
+C1660,Beatriz Pereira,Porto Alegre,RS,1999-06-09,Pessoa Física
+C1661,Olivia Carvalho,Curitiba,PR,1962-02-07,Pessoa Jurídica
+C1662,Elisa Pereira,Curitiba,PR,1981-12-13,Pessoa Física
+C1663,Nicolas Lima,Goiânia,GO,1959-04-13,Pessoa Física
+C1664,Rafaela Souza,São Paulo,SP,2000-10-24,Pessoa Jurídica
+C1665,Diego Gomes,Recife,PE,2005-12-31,Pessoa Física
+C1666,Isabela Nunes,Salvador,BA,1962-05-03,Pessoa Física
+C1667,Eduardo Gomes,Rio de Janeiro,RJ,1971-02-09,Pessoa Física
+C1668,Bruno Oliveira,Recife,PE,1992-05-05,Pessoa Física
+C1669,Valentina Gomes,Salvador,BA,1995-05-14,Pessoa Física
+C1670,Leonardo Costa,Salvador,BA,1973-12-08,Pessoa Física
+C1671,Eduardo Mendes,Rio de Janeiro,RJ,1978-04-07,Pessoa Física
+C1672,Thiago Silva,Recife,PE,1955-07-11,Pessoa Jurídica
+C1673,Ana Costa,Rio de Janeiro,RJ,1997-10-21,Pessoa Jurídica
+C1674,Igor Mendes,Recife,PE,1998-08-31,Pessoa Física
+C1675,Helena Mendes,Campinas,SP,1987-05-13,Pessoa Jurídica
+C1676,Carla Pereira,Curitiba,PR,1967-02-14,Pessoa Física
+C1677,Diego Silva,Porto Alegre,RS,1971-11-20,Pessoa Física
+C1678,Paulo Pereira,Porto Alegre,RS,1976-09-09,Pessoa Jurídica
+C1679,Gabriela Oliveira,Goiânia,GO,1981-12-30,Pessoa Jurídica
+C1680,Paulo Carvalho,Belo Horizonte,MG,1956-12-15,Pessoa Física
+C1681,Juliana Pereira,Belo Horizonte,MG,1994-12-12,Pessoa Jurídica
+C1682,Ana Gomes,Fortaleza,CE,1976-10-07,Pessoa Física
+C1683,Valentina Ribeiro,Curitiba,PR,1959-07-27,Pessoa Física
+C1684,Diego Carvalho,São Paulo,SP,1992-04-17,Pessoa Jurídica
+C1685,Yuri Dias,Campinas,SP,1981-02-01,Pessoa Física
+C1686,Mariana Martins,Fortaleza,CE,2001-01-20,Pessoa Jurídica
+C1687,Daniela Santos,Porto Alegre,RS,2002-05-25,Pessoa Física
+C1688,Valentina Araújo,Recife,PE,2004-08-20,Pessoa Física
+C1689,Juliana Carvalho,Curitiba,PR,1997-06-19,Pessoa Física
+C1690,Yuri Ferreira,Fortaleza,CE,1995-03-22,Pessoa Jurídica
+C1691,Felipe Lima,São Paulo,SP,1972-03-30,Pessoa Jurídica
+C1692,Olivia Almeida,Salvador,BA,2000-07-17,Pessoa Física
+C1693,Leonardo Araújo,Campinas,SP,1997-01-10,Pessoa Física
+C1694,Eduardo Ribeiro,Curitiba,PR,1992-05-25,Pessoa Física
+C1695,Gustavo Costa,Fortaleza,CE,1973-08-03,Pessoa Física
+C1696,Caio Martins,Rio de Janeiro,RJ,1966-08-01,Pessoa Física
+C1697,Felipe Mendes,Porto Alegre,RS,1999-02-26,Pessoa Física
+C1698,Paulo Lima,Recife,PE,1976-01-22,Pessoa Física
+C1699,Bruno Silva,Goiânia,GO,1987-03-10,Pessoa Física
+C1700,Caio Costa,Salvador,BA,1970-09-04,Pessoa Física
+C1701,Karen Carvalho,Rio de Janeiro,RJ,1965-03-23,Pessoa Física
+C1702,Thiago Almeida,Rio de Janeiro,RJ,1998-08-20,Pessoa Física
+C1703,Gustavo Ferreira,Salvador,BA,1959-03-10,Pessoa Física
+C1704,Igor Rocha,Belo Horizonte,MG,1964-05-05,Pessoa Física
+C1705,Gustavo Gomes,Fortaleza,CE,1964-12-13,Pessoa Física
+C1706,Yuri Souza,Campinas,SP,2005-06-18,Pessoa Física
+C1707,Diego Costa,Goiânia,GO,1965-08-04,Pessoa Física
+C1708,Felipe Lima,Salvador,BA,1994-08-11,Pessoa Jurídica
+C1709,Elisa Ferreira,Rio de Janeiro,RJ,1985-01-07,Pessoa Física
+C1710,Igor Rodrigues,Rio de Janeiro,RJ,1994-05-24,Pessoa Jurídica
+C1711,Henrique Martins,,SP,1985-08-15,Pessoa Física
+C1712,Felipe Oliveira,Goiânia,GO,1978-11-12,Pessoa Física
+C1713,Lucas Almeida,Recife,PE,1968-08-07,Pessoa Jurídica
+C1714,Elisa Carvalho,Porto Alegre,RS,1992-02-02,Pessoa Jurídica
+C1715,Igor Rocha,Fortaleza,CE,1987-06-16,Pessoa Física
+C1716,Elisa Silva,Fortaleza,CE,2001-05-31,Pessoa Física
+C1717,Karen Araújo,Rio de Janeiro,RJ,1991-01-13,Pessoa Física
+C1718,Bruno Ribeiro,Recife,PE,1958-04-30,Pessoa Física
+C1719,Bruno Rocha,Campinas,SP,1981-07-13,Pessoa Jurídica
+C1720,Juliana Dias,Recife,PE,1982-04-21,Pessoa Física
+C1721,Ana Nascimento,Salvador,BA,2002-05-08,Pessoa Física
+C1722,Olivia Rodrigues,Recife,PE,2003-11-04,Pessoa Jurídica
+C1723,Juliana Ribeiro,Salvador,BA,1972-09-12,Pessoa Física
+C1724,Bruno Dias,Rio de Janeiro,RJ,1985-01-03,Pessoa Jurídica
+C1725,Rafaela Dias,Belo Horizonte,MG,1980-06-21,Pessoa Física
+C1726,Rafaela Dias,Rio de Janeiro,RJ,1983-01-05,Pessoa Física
+C1727,Ana Silva,Belo Horizonte,MG,2003-06-10,Pessoa Física
+C1728,Helena Lima,Porto Alegre,RS,1992-12-04,Pessoa Física
+C1729,Helena Ferreira,São Paulo,SP,1978-04-21,Pessoa Física
+C1730,Bruno Souza,Rio de Janeiro,RJ,1995-04-05,Pessoa Física
+C1731,Eduardo Silva,Campinas,SP,1995-08-27,Pessoa Física
+C1732,Gustavo Nunes,Porto Alegre,RS,2005-09-28,Pessoa Física
+C1733,João Lima,Salvador,BA,1967-07-23,Pessoa Jurídica
+C1734,Eduardo Almeida,Goiânia,GO,1964-06-10,Pessoa Física
+C1735,Valentina Rodrigues,Goiânia,GO,1987-05-31,Pessoa Jurídica
+C1736,Elisa Carvalho,Rio de Janeiro,RJ,1991-12-20,Pessoa Física
+C1737,Bruno Carvalho,Rio de Janeiro,RJ,1966-09-01,Pessoa Jurídica
+C1738,Olivia Oliveira,Porto Alegre,RS,1988-02-18,Pessoa Jurídica
+C1739,Thiago Rocha,Campinas,SP,1990-06-02,Pessoa Física
+C1740,Paulo Carvalho,Campinas,SP,1994-06-25,Pessoa Jurídica
+C1741,Helena Costa,Recife,PE,1967-12-13,Pessoa Física
+C1742,Daniela Gomes,Fortaleza,CE,1966-08-10,Pessoa Física
+C1743,Olivia Martins,Porto Alegre,RS,1957-12-04,Pessoa Física
+C1744,Lucas Souza,Goiânia,GO,1991-08-29,Pessoa Física
+C1745,Lucas Nunes,Rio de Janeiro,RJ,1980-12-24,Pessoa Física
+C1746,Elisa Souza,Goiânia,GO,1988-04-29,Pessoa Física
+C1747,João Lima,Salvador,BA,1998-08-05,Pessoa Física
+C1748,Elisa Nunes,Belo Horizonte,MG,1992-11-02,Pessoa Física
+C1749,Juliana Lima,Curitiba,PR,1974-05-05,Pessoa Física
+C1750,Ana Souza,Fortaleza,CE,2004-02-14,Pessoa Física
+C1751,Igor Santos,Rio de Janeiro,RJ,1992-06-18,Pessoa Jurídica
+C1752,João Nunes,Campinas,SP,1995-08-02,Pessoa Física
+C1753,Paulo Mendes,Recife,PE,1966-11-30,Pessoa Física
+C1754,Beatriz Gomes,Goiânia,GO,1995-05-14,Pessoa Jurídica
+C1755,Igor Araújo,Belo Horizonte,MG,1963-01-05,Pessoa Jurídica
+C1756,Henrique Ribeiro,Recife,PE,1985-05-31,Pessoa Física
+C1757,Eduardo Nascimento,Fortaleza,CE,1962-12-10,Pessoa Física
+C1758,Valentina Lima,São Paulo,SP,2005-05-02,Pessoa Física
+C1759,Carla Rodrigues,Goiânia,GO,2003-08-11,Pessoa Física
+C1760,Rafaela Rodrigues,Campinas,SP,1997-09-09,Pessoa Física
+C1761,Caio Dias,Rio de Janeiro,RJ,1971-02-15,Pessoa Física
+C1762,Gustavo Rodrigues,Curitiba,PR,1977-01-02,Pessoa Jurídica
+C1763,Gustavo Dias,Rio de Janeiro,RJ,1983-09-30,Pessoa Jurídica
+C1764,Bruno Martins,Campinas,SP,1957-02-01,Pessoa Física
+C1765,Felipe Carvalho,Recife,PE,1957-02-27,Pessoa Física
+C1766,Isabela Oliveira,Recife,PE,1965-04-14,Pessoa Física
+C1767,Felipe Lima,Goiânia,GO,1967-12-03,Pessoa Física
+C1768,Fernanda Oliveira,Curitiba,PR,1968-11-01,Pessoa Física
+C1769,Caio Costa,Recife,PE,1960-04-14,Pessoa Física
+C1770,Ana Santos,Belo Horizonte,MG,1981-09-26,Pessoa Jurídica
+C1771,Karen Pereira,Rio de Janeiro,RJ,1992-01-14,Pessoa Física
+C1772,Mariana Souza,Curitiba,PR,1959-08-27,Pessoa Física
+C1773,Fernanda Mendes,Porto Alegre,RS,1976-03-20,Pessoa Jurídica
+C1774,Fernanda Rocha,Goiânia,GO,1989-07-18,Pessoa Física
+C1775,Bruno Araújo,Curitiba,PR,1996-09-13,Pessoa Jurídica
+C1776,Paulo Silva,Rio de Janeiro,RJ,1991-07-23,Pessoa Física
+C1777,Isabela Dias,São Paulo,SP,1964-02-09,Pessoa Física
+C1778,Beatriz Pereira,Goiânia,GO,1982-04-30,Pessoa Jurídica
+C1779,Carla Rocha,Fortaleza,CE,1973-04-02,Pessoa Física
+C1780,Thiago Costa,,BA,1976-12-29,Pessoa Jurídica
+C1781,Olivia Santos,Goiânia,GO,1955-02-02,Pessoa Jurídica
+C1782,João Costa,Campinas,SP,1955-01-18,Pessoa Física
+C1783,Isabela Mendes,,CE,1977-07-05,Pessoa Jurídica
+C1784,Helena Rodrigues,Salvador,BA,2000-10-13,Pessoa Física
+C1785,Felipe Dias,São Paulo,SP,2005-07-08,Pessoa Física
+C1786,Carla Ribeiro,Curitiba,PR,1966-01-12,Pessoa Física
+C1787,Isabela Carvalho,Goiânia,GO,1973-12-01,Pessoa Física
+C1788,Beatriz Nascimento,Salvador,BA,1995-08-13,Pessoa Física
+C1789,Caio Araújo,Porto Alegre,RS,1985-08-25,Pessoa Física
+C1790,Yuri Araújo,Fortaleza,CE,1956-06-04,Pessoa Física
+C1791,Yuri Martins,São Paulo,SP,1955-05-21,Pessoa Física
+C1792,Nicolas Dias,Belo Horizonte,MG,1998-11-13,Pessoa Jurídica
+C1793,Carla Oliveira,Goiânia,GO,2003-04-29,Pessoa Física
+C1794,Caio Souza,Fortaleza,CE,1986-09-01,Pessoa Jurídica
+C1795,Lucas Ribeiro,Campinas,SP,1970-11-24,Pessoa Física
+C1796,Olivia Ferreira,Rio de Janeiro,RJ,1972-04-24,Pessoa Jurídica
+C1797,Henrique Silva,São Paulo,SP,1980-03-22,Pessoa Física
+C1798,Carla Mendes,Porto Alegre,RS,1982-03-14,Pessoa Física
+C1799,Paulo Ferreira,Porto Alegre,RS,1958-04-20,Pessoa Física
+C1800,Juliana Mendes,Fortaleza,CE,1973-10-04,Pessoa Física
+C1801,Helena Ribeiro,Porto Alegre,RS,1964-12-14,Pessoa Física
+C1802,Rafaela Martins,Campinas,SP,1970-04-18,Pessoa Física
+C1803,Caio Mendes,Campinas,SP,2005-09-13,Pessoa Física
+C1804,Valentina Pereira,Rio de Janeiro,RJ,1960-11-01,Pessoa Física
+C1805,Leonardo Nunes,Curitiba,PR,1975-06-14,Pessoa Física
+C1806,Igor Silva,Porto Alegre,RS,2002-10-24,Pessoa Física
+C1807,Juliana Gomes,Goiânia,GO,1955-03-06,Pessoa Jurídica
+C1808,Igor Araújo,São Paulo,SP,1993-10-21,Pessoa Jurídica
+C1809,Diego Rocha,Curitiba,PR,1996-11-10,Pessoa Jurídica
+C1810,Rafaela Santos,Salvador,BA,1975-02-22,Pessoa Física
+C1811,Leonardo Carvalho,Curitiba,PR,2002-10-07,Pessoa Jurídica
+C1812,Ana Ribeiro,Salvador,BA,1972-06-16,Pessoa Física
+C1813,Juliana Nunes,Rio de Janeiro,RJ,1957-04-11,Pessoa Física
+C1814,Carla Almeida,Recife,PE,1972-08-30,Pessoa Física
+C1815,João Oliveira,Salvador,BA,1963-09-05,Pessoa Física
+C1816,Nicolas Silva,Fortaleza,CE,1984-12-28,Pessoa Física
+C1817,Diego Martins,Porto Alegre,RS,1976-05-20,Pessoa Física
+C1818,Helena Araújo,São Paulo,SP,2001-08-15,Pessoa Física
+C1819,Fernanda Mendes,,RJ,1994-05-05,Pessoa Física
+C1820,Valentina Souza,Fortaleza,CE,1962-09-03,Pessoa Física
+C1821,Mariana Araújo,São Paulo,SP,1960-10-31,Pessoa Física
+C1822,Leonardo Gomes,São Paulo,SP,1959-12-01,Pessoa Física
+C1823,Beatriz Carvalho,Campinas,SP,1960-11-25,Pessoa Física
+C1824,Thiago Santos,São Paulo,SP,1981-06-16,Pessoa Jurídica
+C1825,Diego Mendes,Recife,PE,1991-11-19,Pessoa Física
+C1826,Gustavo Mendes,Campinas,SP,1955-12-14,Pessoa Jurídica
+C1827,Olivia Carvalho,Recife,PE,1964-02-01,Pessoa Física
+C1828,Olivia Rocha,São Paulo,SP,1984-06-11,Pessoa Física
+C1829,Diego Silva,Rio de Janeiro,RJ,1961-01-22,Pessoa Física
+C1830,Elisa Rocha,Campinas,SP,1977-12-28,Pessoa Física
+C1831,Paulo Mendes,Recife,PE,1994-11-21,Pessoa Física
+C1832,Elisa Santos,Porto Alegre,RS,1960-06-05,Pessoa Física
+C1833,Valentina Carvalho,Curitiba,PR,2001-01-13,Pessoa Física
+C1834,Valentina Dias,Curitiba,PR,1968-01-24,Pessoa Física
+C1835,João Mendes,Fortaleza,CE,1985-10-06,Pessoa Física
+C1836,Ana Rocha,Salvador,BA,1967-12-22,Pessoa Física
+C1837,Rafaela Dias,Porto Alegre,RS,1959-11-25,Pessoa Jurídica
+C1838,Gabriela Rodrigues,Salvador,BA,1973-01-20,Pessoa Física
+C1839,Gabriela Martins,Salvador,BA,1996-12-06,Pessoa Física
+C1840,Valentina Araújo,Campinas,SP,1981-11-18,Pessoa Jurídica
+C1841,Felipe Souza,Salvador,BA,1995-10-04,Pessoa Física
+C1842,Henrique Silva,Fortaleza,CE,1975-01-04,Pessoa Física
+C1843,Yuri Rodrigues,Fortaleza,CE,1976-06-11,Pessoa Jurídica
+C1844,Gustavo Ribeiro,Salvador,BA,1973-06-02,Pessoa Jurídica
+C1845,Helena Silva,Belo Horizonte,MG,1987-07-20,Pessoa Física
+C1846,Lucas Silva,Rio de Janeiro,RJ,2004-10-06,Pessoa Física
+C1847,João Gomes,Belo Horizonte,MG,1972-06-10,Pessoa Física
+C1848,Ana Rodrigues,São Paulo,SP,1972-09-30,Pessoa Física
+C1849,Henrique Nascimento,Belo Horizonte,MG,1970-08-20,Pessoa Física
+C1850,Henrique Costa,Goiânia,GO,1972-08-01,Pessoa Física
+C1851,Helena Nascimento,Belo Horizonte,MG,1964-01-29,Pessoa Física
+C1852,Mariana Souza,Belo Horizonte,MG,1985-05-11,Pessoa Física
+C1853,Olivia Almeida,Curitiba,PR,1988-02-29,Pessoa Física
+C1854,Rafaela Mendes,Belo Horizonte,MG,1993-11-29,Pessoa Física
+C1855,Elisa Pereira,Rio de Janeiro,RJ,1972-01-06,Pessoa Física
+C1856,Mariana Ferreira,Goiânia,GO,1983-07-11,Pessoa Jurídica
+C1857,Leonardo Santos,Porto Alegre,RS,1971-12-19,Pessoa Física
+C1858,Karen Almeida,Belo Horizonte,MG,1959-10-12,Pessoa Física
+C1859,Igor Rocha,Belo Horizonte,MG,1998-11-14,Pessoa Física
+C1860,Gustavo Martins,Rio de Janeiro,RJ,1960-10-26,Pessoa Física
+C1861,Mariana Rocha,Goiânia,GO,1988-07-29,Pessoa Jurídica
+C1862,Olivia Costa,Goiânia,GO,1983-11-15,Pessoa Física
+C1863,Daniela Martins,Goiânia,GO,1999-05-23,Pessoa Jurídica
+C1864,Valentina Ribeiro,Curitiba,PR,1958-04-14,Pessoa Física
+C1865,Juliana Rodrigues,Porto Alegre,RS,1995-07-23,Pessoa Física
+C1866,Gabriela Lima,Recife,PE,1993-02-17,Pessoa Jurídica
+C1867,Felipe Ferreira,Campinas,SP,1977-11-01,Pessoa Física
+C1868,Fernanda Oliveira,Belo Horizonte,MG,1981-06-21,Pessoa Jurídica
+C1869,Lucas Almeida,Goiânia,GO,1958-09-10,Pessoa Jurídica
+C1870,Yuri Araújo,Goiânia,GO,1993-03-24,Pessoa Jurídica
+C1871,Nicolas Carvalho,Fortaleza,CE,1987-12-21,Pessoa Jurídica
+C1872,Isabela Ribeiro,Salvador,BA,1957-03-20,Pessoa Física
+C1873,Henrique Nascimento,Fortaleza,CE,1961-10-22,Pessoa Física
+C1874,João Rocha,Rio de Janeiro,RJ,2001-01-02,Pessoa Física
+C1875,Leonardo Almeida,Curitiba,PR,1963-10-30,Pessoa Física
+C1876,Lucas Santos,Rio de Janeiro,RJ,2003-12-27,Pessoa Física
+C1877,Gabriela Araújo,Salvador,BA,1977-06-06,Pessoa Física
+C1878,Gabriela Mendes,Curitiba,PR,1967-05-15,Pessoa Física
+C1879,Fernanda Lima,São Paulo,SP,1980-04-14,Pessoa Física
+C1880,Mariana Nunes,Recife,PE,1956-01-25,Pessoa Jurídica
+C1881,Fernanda Pereira,Goiânia,GO,1990-08-30,Pessoa Física
+C1882,Eduardo Rodrigues,Porto Alegre,RS,1997-07-25,Pessoa Física
+C1883,Valentina Dias,Goiânia,GO,1997-01-19,Pessoa Jurídica
+C1884,Gustavo Oliveira,Salvador,BA,1983-02-01,Pessoa Física
+C1885,Fernanda Carvalho,Recife,PE,1973-10-20,Pessoa Jurídica
+C1886,Igor Dias,Fortaleza,CE,1957-09-13,Pessoa Física
+C1887,Valentina Pereira,Belo Horizonte,MG,1982-05-31,Pessoa Física
+C1888,Gustavo Ferreira,Fortaleza,CE,1985-06-27,Pessoa Física
+C1889,Nicolas Ribeiro,Recife,PE,2003-03-26,Pessoa Física
+C1890,Valentina Silva,Salvador,BA,2005-12-02,Pessoa Física
+C1891,Elisa Araújo,Belo Horizonte,MG,2005-12-22,Pessoa Jurídica
+C1892,Gabriela Ribeiro,Recife,PE,1960-09-18,Pessoa Jurídica
+C1893,Paulo Souza,Porto Alegre,RS,1984-07-02,Pessoa Jurídica
+C1894,Carla Costa,Curitiba,PR,1964-05-11,Pessoa Física
+C1895,Helena Mendes,,SP,1998-11-01,Pessoa Física
+C1896,Gabriela Oliveira,Belo Horizonte,MG,1989-08-14,Pessoa Física
+C1897,Henrique Lima,Porto Alegre,RS,2002-01-17,Pessoa Física
+C1898,Bruno Ferreira,Fortaleza,CE,2001-07-09,Pessoa Física
+C1899,Karen Carvalho,Belo Horizonte,MG,1990-02-01,Pessoa Física
+C1900,Elisa Dias,Rio de Janeiro,RJ,1992-07-15,Pessoa Jurídica
+C1901,Mariana Rodrigues,Rio de Janeiro,RJ,1966-08-28,Pessoa Física
+C1902,Nicolas Martins,Curitiba,PR,1969-03-30,Pessoa Física
+C1903,Gabriela Rocha,Campinas,SP,1996-03-05,Pessoa Física
+C1904,Ana Pereira,Porto Alegre,RS,1994-12-27,Pessoa Física
+C1905,Yuri Almeida,Recife,PE,2002-03-06,Pessoa Física
+C1906,Juliana Martins,Campinas,SP,1996-04-14,Pessoa Jurídica
+C1907,Bruno Oliveira,Campinas,SP,1980-10-30,Pessoa Jurídica
+C1908,Daniela Lima,Salvador,BA,1990-02-01,Pessoa Física
+C1909,Henrique Costa,Recife,PE,1993-10-06,Pessoa Jurídica
+C1910,Leonardo Costa,Recife,PE,1963-07-28,Pessoa Jurídica
+C1911,Henrique Costa,São Paulo,SP,1979-07-25,Pessoa Física
+C1912,Daniela Rodrigues,Rio de Janeiro,RJ,1999-04-10,Pessoa Jurídica
+C1913,Diego Ferreira,Goiânia,GO,1961-11-12,Pessoa Física
+C1914,Fernanda Araújo,Goiânia,GO,1991-10-17,Pessoa Jurídica
+C1915,Isabela Rodrigues,Belo Horizonte,MG,2000-05-26,Pessoa Física
+C1916,Ana Oliveira,Fortaleza,CE,1996-06-09,Pessoa Jurídica
+C1917,Eduardo Ribeiro,Salvador,BA,1972-06-10,Pessoa Jurídica
+C1918,Ana Nascimento,São Paulo,SP,1965-04-15,Pessoa Física
+C1919,Caio Gomes,Salvador,BA,1998-06-28,Pessoa Jurídica
+C1920,Carla Dias,Rio de Janeiro,RJ,1976-09-26,Pessoa Jurídica
+C1921,Paulo Nascimento,Belo Horizonte,MG,1969-06-23,Pessoa Física
+C1922,Yuri Souza,São Paulo,SP,1970-11-25,Pessoa Física
+C1923,Thiago Ribeiro,Rio de Janeiro,RJ,1970-02-10,Pessoa Física
+C1924,Caio Nascimento,São Paulo,SP,1968-10-08,Pessoa Jurídica
+C1925,Felipe Rodrigues,Salvador,BA,1958-02-02,Pessoa Física
+C1926,Daniela Santos,Fortaleza,CE,2001-11-28,Pessoa Física
+C1927,Daniela Lima,Recife,PE,1994-10-31,Pessoa Física
+C1928,Ana Santos,Campinas,SP,1988-11-09,Pessoa Física
+C1929,Lucas Almeida,Porto Alegre,RS,1972-12-10,Pessoa Física
+C1930,Nicolas Silva,São Paulo,SP,1956-04-22,Pessoa Física
+C1931,Caio Oliveira,Porto Alegre,RS,1974-10-15,Pessoa Física
+C1932,Eduardo Costa,Belo Horizonte,MG,1958-12-13,Pessoa Jurídica
+C1933,Diego Araújo,Goiânia,GO,1983-12-13,Pessoa Física
+C1934,Gabriela Dias,Campinas,SP,1990-06-11,Pessoa Jurídica
+C1935,Henrique Rodrigues,Rio de Janeiro,RJ,1964-07-01,Pessoa Física
+C1936,Felipe Silva,Salvador,BA,1991-01-29,Pessoa Física
+C1937,Mariana Rodrigues,São Paulo,SP,1996-02-28,Pessoa Física
+C1938,Caio Nascimento,Rio de Janeiro,RJ,1988-02-07,Pessoa Física
+C1939,Juliana Rodrigues,Rio de Janeiro,RJ,1991-11-18,Pessoa Física
+C1940,Paulo Souza,Campinas,SP,2003-02-07,Pessoa Física
+C1941,Diego Mendes,Curitiba,PR,1984-02-06,Pessoa Jurídica
+C1942,Karen Costa,Belo Horizonte,MG,1983-07-12,Pessoa Jurídica
+C1943,Karen Silva,Rio de Janeiro,RJ,1995-04-10,Pessoa Jurídica
+C1944,Beatriz Almeida,Goiânia,GO,2000-03-01,Pessoa Física
+C1945,Ana Mendes,Porto Alegre,RS,1966-02-17,Pessoa Física
+C1946,Eduardo Carvalho,Porto Alegre,RS,1976-11-06,Pessoa Física
+C1947,Elisa Ferreira,São Paulo,SP,1999-09-29,Pessoa Física
+C1948,Elisa Ribeiro,,RS,1973-05-03,Pessoa Física
+C1949,Leonardo Mendes,Porto Alegre,RS,1994-10-23,Pessoa Física
+C1950,Isabela Araújo,Belo Horizonte,MG,1958-07-21,Pessoa Jurídica
+C1951,Fernanda Silva,Curitiba,PR,1975-07-19,Pessoa Física
+C1952,Henrique Rodrigues,Salvador,BA,2003-05-21,Pessoa Física
+C1953,Gustavo Almeida,Porto Alegre,RS,1989-03-23,Pessoa Física
+C1954,Olivia Silva,Belo Horizonte,MG,1960-10-18,Pessoa Jurídica
+C1955,Gabriela Santos,Rio de Janeiro,RJ,1967-09-12,Pessoa Física
+C1956,Carla Costa,Belo Horizonte,MG,2004-03-28,Pessoa Física
+C1957,Rafaela Oliveira,Porto Alegre,RS,1993-03-29,Pessoa Jurídica
+C1958,Felipe Rodrigues,Curitiba,PR,1976-12-21,Pessoa Jurídica
+C1959,Yuri Almeida,Belo Horizonte,MG,1982-03-12,Pessoa Física
+C1960,Olivia Rodrigues,Campinas,SP,1979-05-23,Pessoa Jurídica
+C1961,Lucas Ribeiro,Rio de Janeiro,RJ,1988-11-20,Pessoa Física
+C1962,Olivia Carvalho,Fortaleza,CE,2000-05-01,Pessoa Jurídica
+C1963,Helena Martins,Belo Horizonte,MG,1956-10-11,Pessoa Jurídica
+C1964,Igor Oliveira,Recife,PE,1981-12-07,Pessoa Física
+C1965,Eduardo Costa,Goiânia,GO,1978-01-30,Pessoa Jurídica
+C1966,João Gomes,Fortaleza,CE,1980-05-29,Pessoa Jurídica
+C1967,Yuri Martins,Goiânia,GO,1961-06-15,Pessoa Física
+C1968,Daniela Martins,Belo Horizonte,MG,1972-07-23,Pessoa Física
+C1969,Ana Silva,Porto Alegre,RS,1999-12-02,Pessoa Física
+C1970,Mariana Carvalho,Fortaleza,CE,1990-05-28,Pessoa Física
+C1971,Paulo Lima,Recife,PE,1961-05-23,Pessoa Jurídica
+C1972,Leonardo Souza,São Paulo,SP,1989-07-10,Pessoa Física
+C1973,Fernanda Carvalho,Porto Alegre,RS,1977-11-25,Pessoa Física
+C1974,Daniela Martins,Goiânia,GO,1988-01-12,Pessoa Física
+C1975,Leonardo Carvalho,Recife,PE,1977-02-20,Pessoa Física
+C1976,Bruno Ferreira,Fortaleza,CE,1957-07-14,Pessoa Física
+C1977,Yuri Gomes,Curitiba,PR,1968-03-21,Pessoa Física
+C1978,Yuri Nunes,Porto Alegre,RS,1969-06-25,Pessoa Física
+C1979,Fernanda Oliveira,Rio de Janeiro,RJ,1989-06-25,Pessoa Jurídica
+C1980,Juliana Oliveira,Campinas,SP,2001-07-09,Pessoa Física
+C1981,Felipe Carvalho,Recife,PE,1977-09-08,Pessoa Física
+C1982,Thiago Ribeiro,Goiânia,GO,1982-08-18,Pessoa Jurídica
+C1983,Diego Nunes,Rio de Janeiro,RJ,1985-11-24,Pessoa Física
+C1984,Eduardo Rodrigues,Curitiba,PR,1990-09-14,Pessoa Física
+C1985,Felipe Martins,São Paulo,SP,1955-02-21,Pessoa Física
+C1986,Fernanda Carvalho,Rio de Janeiro,RJ,2002-02-04,Pessoa Jurídica
+C1987,Eduardo Carvalho,Curitiba,PR,1970-04-23,Pessoa Física
+C1988,Felipe Pereira,Salvador,BA,1972-10-06,Pessoa Jurídica
+C1989,Rafaela Souza,Belo Horizonte,MG,1995-06-07,Pessoa Física
+C1990,Gabriela Santos,Belo Horizonte,MG,1971-05-24,Pessoa Física
+C1991,Juliana Carvalho,Curitiba,PR,1994-07-16,Pessoa Física
+C1992,Carla Lima,Belo Horizonte,MG,1962-09-09,Pessoa Jurídica
+C1993,Isabela Oliveira,Rio de Janeiro,RJ,1985-09-11,Pessoa Física
+C1994,Henrique Martins,Campinas,SP,1998-07-12,Pessoa Física
+C1995,Bruno Nascimento,São Paulo,SP,1955-08-25,Pessoa Física
+C1996,Gabriela Rocha,Rio de Janeiro,RJ,1955-08-26,Pessoa Jurídica
+C1997,Rafaela Nascimento,Campinas,SP,1998-08-05,Pessoa Jurídica
+C1998,Yuri Carvalho,Salvador,BA,1985-03-12,Pessoa Física
+C1999,Karen Almeida,Salvador,BA,1987-05-29,Pessoa Jurídica
+C2000,Yuri Santos,Recife,PE,1986-12-10,Pessoa Física
+C1539,Nicolas Souza,São Paulo,SP,1989-06-01,Pessoa Jurídica
+C1670,Leonardo Costa,Salvador,BA,1973-12-08,Pessoa Física
+C0510,Thiago Araújo,Porto Alegre,RS,1980-05-24,Pessoa Jurídica
+C0755,Paulo Nascimento,Fortaleza,CE,1963-03-06,Pessoa Jurídica
+C0926,Mariana Souza,São Paulo,SP,2002-12-25,Pessoa Física
+C1267,Juliana Santos,Fortaleza,CE,1964-04-01,Pessoa Física
+C1406,Mariana Almeida,Porto Alegre,RS,1961-08-06,Pessoa Jurídica
+C1350,João Gomes,Curitiba,PR,1961-10-17,Pessoa Jurídica
+C1782,João Costa,Campinas,SP,1955-01-18,Pessoa Física
+C0974,Felipe Nascimento,São Paulo,SP,1971-02-25,Pessoa Jurídica
+C1055,Beatriz Mendes,Recife,PE,1991-04-25,Pessoa Física
+C0847,Igor Lima,São Paulo,SP,1987-04-26,Pessoa Física
+C1353,Mariana Araújo,Recife,PE,1960-05-22,Pessoa Física
+C0385,Valentina Ferreira,Goiânia,GO,1996-12-06,Pessoa Física
+C0007,Elisa Rodrigues,,PR,1985-03-13,Pessoa Física
